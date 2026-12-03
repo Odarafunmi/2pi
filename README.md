@@ -29,24 +29,17 @@ Section 3 (Our story) is out of the page for now. Its markup, script, styles and
 
 `js/core.js` holds the shared pieces (entrances, odometer, lightbox, hearts, confetti, focus trap, scroll lock). `js/main.js` has the progress hairline, the `ScrollTrigger.refresh()` calls after images and fonts load, and the generic entrances. `docs/ayinke-anniversary-prd.md` is the brief the page was built from.
 
-## What is left for you to fill in
+## Content and dates
 
-### 1. The two bracketed slots
+The archived story section still has its own placeholders, listed in `archive/our-story/README.md`.
 
-Each one is a `<span class="slot">` in `index.html`. Search for `class="slot"` to find them. (The nine slots in the archived story section are listed in `archive/our-story/README.md`.)
-
-| Slot | Where | What it needs |
-| --- | --- | --- |
-| `[a small detail of how it felt in the beginning]` | The letter, third paragraph | A detail from the early days |
-| `[a specific moment]` | The letter, fifth paragraph | A moment you still think about |
-
-### 2. The photos
+### The photos
 
 The 20 submitted photos are stored in `assets/photos/memory-01.webp` through `memory-20.webp`. The gallery, mosaic, letter and finale reuse these files. To replace a photo, keep its filename and update its image dimensions and alt text in `index.html` if needed. The original uploads were converted to WebP without enlarging them.
 
 The gallery filters separate the photos of the couple, Ayinke and Odarafunmi. The mosaic uses 15 of the supplied images (four together and eleven of Ayinke), has previous, pause and next controls, the preview’s layout-tuning controls and an optional desktop scroll mode.
 
-### 3. The dates
+### The dates
 
 The start date is `AY.CONFIG.startISO` in `js/core.js` (2 May 2026, 00:00 in UTC+1). The countdown target is `TARGET` in `js/finale.js` (2 January 2027). If you change the start date, also change the two date labels in `index.html`: the hero date and the first scrubber stop.
 
