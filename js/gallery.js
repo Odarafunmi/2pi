@@ -186,7 +186,7 @@
       list = visibleCards();
       i = (i + dir + list.length) % list.length;
       var c = list[i];
-      return { img: $('img', c), title: $('.card__caption', c).textContent, meta: pad(i + 1) + ' / ' + pad(list.length) };
+      return { img: $('img', c), title: '', meta: pad(i + 1) + ' / ' + pad(list.length) };
     }
     var first = target(0);
     AY.lightbox.open({

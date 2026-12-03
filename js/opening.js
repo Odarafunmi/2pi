@@ -12,7 +12,7 @@
 
   var hero = $('#opening'), petalsEl = $('#hero-petals'), glow = $('.hero__glow');
   var date = $('.hero__date'), sevenEl = $('#hero-seven'), title = $('#hero-title');
-  var sub = $('.hero__sub'), portrait = $('.hero__portrait'), img = $('#hero-photo');
+  var sub = $('.hero__sub');
   var hint = $('.scroll-hint'), hintLine = $('.scroll-hint__line');
 
   var opened = false, heroPlayed = false, breathTween = null;
@@ -41,10 +41,6 @@
       }, 0.1)
       .from(words, { yPercent: 110, duration: 0.9, ease: AY.EASE.soft, stagger: 0.08 }, 0.35)
       .from(sub, { autoAlpha: 0, y: 16, duration: 0.8, ease: AY.EASE.soft }, 0.95)
-      .fromTo(portrait,
-        { clipPath: 'inset(100% 0% 0% 0% round 28px)' },
-        { clipPath: 'inset(0% 0% 0% 0% round 28px)', duration: AY.DUR.hero, ease: 'power3.inOut' }, 0.45)
-      .fromTo(img, { scale: 1.15 }, { scale: 1, duration: AY.DUR.hero, ease: AY.EASE.soft }, 0.45)
       .from(hint, { autoAlpha: 0, duration: AY.DUR.base, ease: 'none' }, 1.5)
       .add(function () {
         gsap.fromTo(hintLine, { scaleY: 0 }, {
@@ -54,7 +50,7 @@
   }
 
   /* ------------------------------------------------------------
-     Ambient: drifting petals, pointer glow, portrait drift
+     Ambient: drifting petals and pointer glow
      ------------------------------------------------------------ */
   AY.match(function (env) {
     var reduce = env.reduce;
@@ -103,13 +99,6 @@
         var r = hero.getBoundingClientRect();
         xTo(e.clientX - r.left);
         yTo(e.clientY - r.top);
-      });
-    }
-
-    if (!reduce) {
-      gsap.to(img, {
-        yPercent: -8, ease: 'none',
-        scrollTrigger: { trigger: hero, start: 'top top', end: 'bottom top', scrub: true }
       });
     }
 

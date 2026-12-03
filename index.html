@@ -14,7 +14,7 @@
   <link rel="preload" href="assets/fonts/plus-jakarta-sans-latin-600-normal.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath fill='%23E8506E' d='M12 21s-7.5-4.35-9.3-9.3C1.5 8.1 3.6 5 6.8 5c1.9 0 3.6 1 5.2 2.9C13.6 6 15.3 5 17.2 5c3.2 0 5.3 3.1 4.1 6.7C19.5 16.65 12 21 12 21z'/%3E%3C/svg%3E">
   <link rel="stylesheet" href="css/fonts.css">
-  <link rel="stylesheet" href="css/styles.css">
+  <link rel="stylesheet" href="css/styles.css?v=20261203-surprise-fix">
 </head>
 <body>
 
@@ -43,9 +43,6 @@
           <h1 class="display hero__title" id="hero-title" data-split-words>Seven months of you.</h1>
           <p class="hero__sub">Ayinke mi, this page is for you. Take your time. Nothing here is in a hurry.</p>
         </div>
-        <figure class="hero__portrait">
-          <img id="hero-photo" src="assets/photos/01-opening-ayinke.webp" alt="Ayinke, smiling" width="1280" height="1600" fetchpriority="high" decoding="async">
-        </figure>
       </div>
 
       <a class="scroll-hint" href="#time">
@@ -91,22 +88,22 @@
           <div class="scrub__bounds" id="scrub-bounds">
             <div class="scrub__line" id="scrub-line">
               <span class="scrub__progress" id="scrub-progress" aria-hidden="true"></span>
-              <span class="scrub__stop" style="--i:0"><span class="scrub__dot"></span><span class="scrub__name">Jun</span></span>
-              <span class="scrub__stop" style="--i:1"><span class="scrub__dot"></span><span class="scrub__name">Jul</span></span>
-              <span class="scrub__stop" style="--i:2"><span class="scrub__dot"></span><span class="scrub__name">Aug</span></span>
-              <span class="scrub__stop" style="--i:3"><span class="scrub__dot"></span><span class="scrub__name">Sep</span></span>
-              <span class="scrub__stop" style="--i:4"><span class="scrub__dot"></span><span class="scrub__name">Oct</span></span>
-              <span class="scrub__stop" style="--i:5"><span class="scrub__dot"></span><span class="scrub__name">Nov</span></span>
-              <span class="scrub__stop" style="--i:6"><span class="scrub__dot"></span><span class="scrub__name">Dec</span></span>
+              <button type="button" class="scrub__stop" style="--i:0" aria-label="Select Jun" aria-pressed="false"><span class="scrub__dot"></span><span class="scrub__name">Jun</span></button>
+              <button type="button" class="scrub__stop" style="--i:1" aria-label="Select Jul" aria-pressed="false"><span class="scrub__dot"></span><span class="scrub__name">Jul</span></button>
+              <button type="button" class="scrub__stop" style="--i:2" aria-label="Select Aug" aria-pressed="false"><span class="scrub__dot"></span><span class="scrub__name">Aug</span></button>
+              <button type="button" class="scrub__stop" style="--i:3" aria-label="Select Sep" aria-pressed="false"><span class="scrub__dot"></span><span class="scrub__name">Sep</span></button>
+              <button type="button" class="scrub__stop" style="--i:4" aria-label="Select Oct" aria-pressed="false"><span class="scrub__dot"></span><span class="scrub__name">Oct</span></button>
+              <button type="button" class="scrub__stop" style="--i:5" aria-label="Select Nov" aria-pressed="false"><span class="scrub__dot"></span><span class="scrub__name">Nov</span></button>
+              <button type="button" class="scrub__stop" style="--i:6" aria-label="Select Dec" aria-pressed="false"><span class="scrub__dot"></span><span class="scrub__name">Dec</span></button>
             </div>
             <div class="scrub__handle" id="scrub-handle" role="slider" tabindex="0"
-                 aria-label="Month" aria-valuemin="1" aria-valuemax="7" aria-valuenow="7" aria-valuetext="December, month seven"></div>
+                 aria-label="Month" aria-valuemin="1" aria-valuemax="7" aria-valuenow="1" aria-valuetext="June, month one"></div>
           </div>
 
           <div class="scrub__card">
-            <div class="scrub__swap" id="scrub-swap">
-              <p class="label scrub__when">2 December 2026 · Month seven</p>
-              <p class="scrub__caption">The seventh month. I would choose you again today, and tomorrow.</p>
+            <div class="scrub__swap" id="scrub-swap" aria-live="polite" aria-atomic="true">
+              <p class="label scrub__when">2 June 2026 · Month one</p>
+              <p class="scrub__caption">The first month. Everything felt new, and somehow I already knew.</p>
             </div>
           </div>
 
@@ -195,7 +192,7 @@
               </button>
             </h3>
             <div class="reason__panel" id="reason-panel-5" role="region" aria-labelledby="reason-btn-5">
-              <div class="reason__inner"><p>You believed in my work before I could see the result. You encouraged me when I doubted my designs, my plans and my future. <span class="slot">[a specific time she supported you]</span> Whatever I build from here, a piece of it stands on your faith in me. Thank you for being my loudest cheerleader and my calmest place.</p></div>
+              <div class="reason__inner"><p>You believed in my work before I could see the result. You have always been my best source of encouragement to be better, in my self-development, my designs and my future. Whatever I build from here, a piece of it stands on your faith in me. Thank you for being my loudest cheerleader and my calmest place.</p></div>
             </div>
             <span class="reason__hair" aria-hidden="true"></span>
           </li>
@@ -234,7 +231,7 @@
               </button>
             </h3>
             <div class="reason__panel" id="reason-panel-8" role="region" aria-labelledby="reason-btn-8">
-              <div class="reason__inner"><p>Outwardly, yes, and I notice it every time. But the beauty I love most is how you carry yourself: your grace, your laugh, the way you care. I see you dressed up and I see you with no effort at all, and I think the same thing both times. I am lucky.</p></div>
+              <div class="reason__inner"><p>The beauty I love most is how you carry yourself: your grace, your love and the way you care. I see you dressed up and I see you with no effort at all, and I think the same thing both times. I am lucky.</p></div>
             </div>
             <span class="reason__hair" aria-hidden="true"></span>
           </li>
@@ -412,7 +409,7 @@
           <p class="moment__hint" data-hint>Tap the face.</p>
           <div class="moment__body" data-body>
             <p>Hello, beautiful. I am going to guess your day has been heavier than it should be, so I am going to take a few minutes of it back.</p>
-            <p>Remember <span class="slot">[a moment she laughed so hard she could not breathe]</span> I replay that more often than I admit. Your laugh is one of my favourite sounds in the world, and I would take a hundred bad days just to hear it once. So here is my promise: I will keep trying to be the reason it happens.</p>
+            <p>Your laugh is one of my favourite sounds in the world, and I would take a hundred bad days just to hear it once. So here is my promise: I will keep trying to be the reason it happens.</p>
             <p>You are allowed to smile today, even if only a little. Not because everything is perfect, but because you are loved, you are capable, and someone out here thinks you are the best thing about his life. That someone is me. You light up a room without trying, and you light up my whole world on purpose.</p>
             <p>So go on. Let the corners of your mouth go up, just for me. There it is. That is the smile I fell for. Keep it for the rest of the day.</p>
             <p class="signature">Odarafunmi Loves Ayinke ❤</p>
@@ -484,7 +481,7 @@
           <p class="moment__hint" data-hint>Light all seven stars.</p>
           <div class="moment__body" data-body>
             <p>I wish you could see yourself through my eyes for just one minute. You would never doubt yourself again.</p>
-            <p>I see a woman who works hard, loves deeply and keeps going even when it is difficult. I see someone whose kindness is not a performance, and whose strength is quiet but real. I see <span class="slot">[something specific she is great at]</span> None of that is small, and none of it is an accident.</p>
+            <p>I see a woman who works hard, loves deeply and keeps going even when it is difficult. I see someone whose kindness is not a performance, and whose strength is quiet but real. I have seen you go the extra mile for those you care about: your friends, your family and even people you know on a neutral basis. That speaks so much of the grace and love you carry. None of that is small, and none of it is an accident.</p>
             <p>When doubt speaks, remember that it is a voice, not a fact. You are allowed to be unfinished and still be worthy. Nobody has it all figured out, and the ones who pretend they do are simply better at hiding it. You are growing, and growth is never a straight line.</p>
             <p>You do not have to prove anything to me. I believe in you completely, and I always have. Whatever you are aiming at, aim at it. I will be right behind you, cheering the loudest.</p>
             <p>You are a star, Ayinke. Do not let anyone, including your own mind, tell you otherwise.</p>
@@ -532,6 +529,7 @@
             <button class="chip is-active" type="button" data-filter="all" aria-pressed="true">All</button>
             <button class="chip" type="button" data-filter="us" aria-pressed="false">Us</button>
             <button class="chip" type="button" data-filter="you" aria-pressed="false">You</button>
+            <button class="chip" type="button" data-filter="me" aria-pressed="false">Me</button>
           </div>
           <button class="text-btn gallery__shuffle" type="button" id="gallery-shuffle">Shuffle</button>
           <p class="label gallery__hearts" aria-live="polite">Hearts sent: <span id="gallery-hearts">0</span></p>
@@ -542,122 +540,142 @@
         <ul class="gallery__track" id="gallery-track">
           <li class="card" data-cat="us">
             <figure class="card__figure">
-              <button class="card__btn" type="button" aria-label="Open photo: Us, unposed.">
-                <span class="frame"><img src="assets/photos/08-us-01.webp" alt="Us, unposed." width="1280" height="1600" loading="lazy" decoding="async"><span class="card__shine" aria-hidden="true"></span></span>
+              <button class="card__btn" type="button" aria-label="Open photo: Ayinke and Odarafunmi smiling together at a celebration">
+                <span class="frame"><img src="assets/photos/memory-08.webp" alt="Ayinke and Odarafunmi smiling together at a celebration" width="810" height="1080" loading="lazy" decoding="async"><span class="card__shine" aria-hidden="true"></span></span>
               </button>
-              <figcaption class="card__caption">Us, unposed.</figcaption>
-            </figure>
-          </li>
-          <li class="card" data-cat="us">
-            <figure class="card__figure">
-              <button class="card__btn" type="button" aria-label="Open photo: The kind of laugh you cannot plan.">
-                <span class="frame"><img src="assets/photos/09-us-02.webp" alt="The kind of laugh you cannot plan." width="1280" height="1600" loading="lazy" decoding="async"><span class="card__shine" aria-hidden="true"></span></span>
-              </button>
-              <figcaption class="card__caption">The kind of laugh you cannot plan.</figcaption>
             </figure>
           </li>
           <li class="card" data-cat="you">
             <figure class="card__figure">
-              <button class="card__btn" type="button" aria-label="Open photo: This one, Ayinke. This one.">
-                <span class="frame"><img src="assets/photos/18-you-01.webp" alt="This one, Ayinke. This one." width="1280" height="1600" loading="lazy" decoding="async"><span class="card__shine" aria-hidden="true"></span></span>
+              <button class="card__btn" type="button" aria-label="Open photo: Ayinke in a green outfit">
+                <span class="frame"><img src="assets/photos/memory-01.webp" alt="Ayinke in a green outfit" width="809" height="1080" loading="lazy" decoding="async"><span class="card__shine" aria-hidden="true"></span></span>
               </button>
-              <figcaption class="card__caption">This one, Ayinke. This one.</figcaption>
             </figure>
           </li>
           <li class="card" data-cat="us">
             <figure class="card__figure">
-              <button class="card__btn" type="button" aria-label="Open photo: My favourite place is next to you.">
-                <span class="frame"><img src="assets/photos/10-us-03.webp" alt="My favourite place is next to you." width="1280" height="1600" loading="lazy" decoding="async"><span class="card__shine" aria-hidden="true"></span></span>
+              <button class="card__btn" type="button" aria-label="Open photo: Ayinke and Odarafunmi together at a celebration">
+                <span class="frame"><img src="assets/photos/memory-06.webp" alt="Ayinke and Odarafunmi together at a celebration" width="810" height="1080" loading="lazy" decoding="async"><span class="card__shine" aria-hidden="true"></span></span>
               </button>
-              <figcaption class="card__caption">My favourite place is next to you.</figcaption>
-            </figure>
-          </li>
-          <li class="card" data-cat="us">
-            <figure class="card__figure">
-              <button class="card__btn" type="button" aria-label="Open photo: where this was taken">
-                <span class="frame"><img src="assets/photos/11-us-04.webp" alt="A photo of us together" width="1280" height="1600" loading="lazy" decoding="async"><span class="card__shine" aria-hidden="true"></span></span>
-              </button>
-              <figcaption class="card__caption"><span class="slot">[where this was taken]</span></figcaption>
             </figure>
           </li>
           <li class="card" data-cat="you">
             <figure class="card__figure">
-              <button class="card__btn" type="button" aria-label="Open photo: Effortless.">
-                <span class="frame"><img src="assets/photos/19-you-02.webp" alt="Effortless." width="1280" height="1600" loading="lazy" decoding="async"><span class="card__shine" aria-hidden="true"></span></span>
+              <button class="card__btn" type="button" aria-label="Open photo: Ayinke smiling in a pink top">
+                <span class="frame"><img src="assets/photos/memory-14.webp" alt="Ayinke smiling in a pink top" width="720" height="1280" loading="lazy" decoding="async"><span class="card__shine" aria-hidden="true"></span></span>
               </button>
-              <figcaption class="card__caption">Effortless.</figcaption>
             </figure>
           </li>
-          <li class="card" data-cat="us">
+          <li class="card" data-cat="me">
             <figure class="card__figure">
-              <button class="card__btn" type="button" aria-label="Open photo: Dressed up and still looking at you.">
-                <span class="frame"><img src="assets/photos/12-us-05.webp" alt="Dressed up and still looking at you." width="1280" height="1600" loading="lazy" decoding="async"><span class="card__shine" aria-hidden="true"></span></span>
+              <button class="card__btn" type="button" aria-label="Open photo: Odarafunmi in a pink cap">
+                <span class="frame"><img src="assets/photos/memory-03.webp" alt="Odarafunmi in a pink cap" width="540" height="960" loading="lazy" decoding="async"><span class="card__shine" aria-hidden="true"></span></span>
               </button>
-              <figcaption class="card__caption">Dressed up and still looking at you.</figcaption>
-            </figure>
-          </li>
-          <li class="card" data-cat="us">
-            <figure class="card__figure">
-              <button class="card__btn" type="button" aria-label="Open photo: Quiet days are the best days.">
-                <span class="frame"><img src="assets/photos/13-us-06.webp" alt="Quiet days are the best days." width="1280" height="1600" loading="lazy" decoding="async"><span class="card__shine" aria-hidden="true"></span></span>
-              </button>
-              <figcaption class="card__caption">Quiet days are the best days.</figcaption>
             </figure>
           </li>
           <li class="card" data-cat="you">
             <figure class="card__figure">
-              <button class="card__btn" type="button" aria-label="Open photo: The smile I fell for.">
-                <span class="frame"><img src="assets/photos/20-you-03.webp" alt="The smile I fell for." width="1280" height="1600" loading="lazy" decoding="async"><span class="card__shine" aria-hidden="true"></span></span>
+              <button class="card__btn" type="button" aria-label="Open photo: Ayinke smiling in a pink gele">
+                <span class="frame"><img src="assets/photos/memory-12.webp" alt="Ayinke smiling in a pink gele" width="810" height="1080" loading="lazy" decoding="async"><span class="card__shine" aria-hidden="true"></span></span>
               </button>
-              <figcaption class="card__caption">The smile I fell for.</figcaption>
             </figure>
           </li>
           <li class="card" data-cat="us">
             <figure class="card__figure">
-              <button class="card__btn" type="button" aria-label="Open photo: You make every frame better.">
-                <span class="frame"><img src="assets/photos/14-us-07.webp" alt="You make every frame better." width="1280" height="1600" loading="lazy" decoding="async"><span class="card__shine" aria-hidden="true"></span></span>
+              <button class="card__btn" type="button" aria-label="Open photo: Ayinke and Odarafunmi together, dressed for a celebration">
+                <span class="frame"><img src="assets/photos/memory-10.webp" alt="Ayinke and Odarafunmi together, dressed for a celebration" width="810" height="1080" loading="lazy" decoding="async"><span class="card__shine" aria-hidden="true"></span></span>
               </button>
-              <figcaption class="card__caption">You make every frame better.</figcaption>
-            </figure>
-          </li>
-          <li class="card" data-cat="us">
-            <figure class="card__figure">
-              <button class="card__btn" type="button" aria-label="Open photo: Proof that we are happy.">
-                <span class="frame"><img src="assets/photos/15-us-08.webp" alt="Proof that we are happy." width="1280" height="1600" loading="lazy" decoding="async"><span class="card__shine" aria-hidden="true"></span></span>
-              </button>
-              <figcaption class="card__caption">Proof that we are happy.</figcaption>
             </figure>
           </li>
           <li class="card" data-cat="you">
             <figure class="card__figure">
-              <button class="card__btn" type="button" aria-label="Open photo: Grace, as always.">
-                <span class="frame"><img src="assets/photos/21-you-04.webp" alt="Grace, as always." width="1280" height="1600" loading="lazy" decoding="async"><span class="card__shine" aria-hidden="true"></span></span>
+              <button class="card__btn" type="button" aria-label="Open photo: Ayinke wearing glasses">
+                <span class="frame"><img src="assets/photos/memory-02.webp" alt="Ayinke wearing glasses" width="809" height="1080" loading="lazy" decoding="async"><span class="card__shine" aria-hidden="true"></span></span>
               </button>
-              <figcaption class="card__caption">Grace, as always.</figcaption>
             </figure>
           </li>
-          <li class="card" data-cat="us">
+          <li class="card" data-cat="me">
             <figure class="card__figure">
-              <button class="card__btn" type="button" aria-label="Open photo: Same smile, different day.">
-                <span class="frame"><img src="assets/photos/16-us-09.webp" alt="Same smile, different day." width="1280" height="1600" loading="lazy" decoding="async"><span class="card__shine" aria-hidden="true"></span></span>
+              <button class="card__btn" type="button" aria-label="Open photo: Odarafunmi at a celebration">
+                <span class="frame"><img src="assets/photos/memory-07.webp" alt="Odarafunmi at a celebration" width="810" height="1080" loading="lazy" decoding="async"><span class="card__shine" aria-hidden="true"></span></span>
               </button>
-              <figcaption class="card__caption">Same smile, different day.</figcaption>
-            </figure>
-          </li>
-          <li class="card" data-cat="us">
-            <figure class="card__figure">
-              <button class="card__btn" type="button" aria-label="Open photo: My person, in my favourite photo.">
-                <span class="frame"><img src="assets/photos/17-us-10.webp" alt="My person, in my favourite photo." width="1280" height="1600" loading="lazy" decoding="async"><span class="card__shine" aria-hidden="true"></span></span>
-              </button>
-              <figcaption class="card__caption">My person, in my favourite photo.</figcaption>
             </figure>
           </li>
           <li class="card" data-cat="you">
             <figure class="card__figure">
-              <button class="card__btn" type="button" aria-label="Open photo: How I see you every day.">
-                <span class="frame"><img src="assets/photos/22-you-05.webp" alt="How I see you every day." width="1280" height="1600" loading="lazy" decoding="async"><span class="card__shine" aria-hidden="true"></span></span>
+              <button class="card__btn" type="button" aria-label="Open photo: Ayinke smiling in the sunshine">
+                <span class="frame"><img src="assets/photos/memory-16.webp" alt="Ayinke smiling in the sunshine" width="720" height="1280" loading="lazy" decoding="async"><span class="card__shine" aria-hidden="true"></span></span>
               </button>
-              <figcaption class="card__caption">How I see you every day.</figcaption>
+            </figure>
+          </li>
+          <li class="card" data-cat="us">
+            <figure class="card__figure">
+              <button class="card__btn" type="button" aria-label="Open photo: Ayinke and Odarafunmi at a celebration">
+                <span class="frame"><img src="assets/photos/memory-11.webp" alt="Ayinke and Odarafunmi at a celebration" width="810" height="1080" loading="lazy" decoding="async"><span class="card__shine" aria-hidden="true"></span></span>
+              </button>
+            </figure>
+          </li>
+          <li class="card" data-cat="you">
+            <figure class="card__figure">
+              <button class="card__btn" type="button" aria-label="Open photo: Ayinke dressed up in a pink gele">
+                <span class="frame"><img src="assets/photos/memory-04.webp" alt="Ayinke dressed up in a pink gele" width="720" height="1280" loading="lazy" decoding="async"><span class="card__shine" aria-hidden="true"></span></span>
+              </button>
+            </figure>
+          </li>
+          <li class="card" data-cat="me">
+            <figure class="card__figure">
+              <button class="card__btn" type="button" aria-label="Open photo: Odarafunmi dressed for a celebration">
+                <span class="frame"><img src="assets/photos/memory-09.webp" alt="Odarafunmi dressed for a celebration" width="810" height="1080" loading="lazy" decoding="async"><span class="card__shine" aria-hidden="true"></span></span>
+              </button>
+            </figure>
+          </li>
+          <li class="card" data-cat="you">
+            <figure class="card__figure">
+              <button class="card__btn" type="button" aria-label="Open photo: Ayinke in a pink jacket">
+                <span class="frame"><img src="assets/photos/memory-05.webp" alt="Ayinke in a pink jacket" width="504" height="896" loading="lazy" decoding="async"><span class="card__shine" aria-hidden="true"></span></span>
+              </button>
+            </figure>
+          </li>
+          <li class="card" data-cat="you">
+            <figure class="card__figure">
+              <button class="card__btn" type="button" aria-label="Open photo: Ayinke in a patterned dress">
+                <span class="frame"><img src="assets/photos/memory-13.webp" alt="Ayinke in a patterned dress" width="1266" height="1280" loading="lazy" decoding="async"><span class="card__shine" aria-hidden="true"></span></span>
+              </button>
+            </figure>
+          </li>
+          <li class="card" data-cat="you">
+            <figure class="card__figure">
+              <button class="card__btn" type="button" aria-label="Open photo: Ayinke in a green outfit and headwrap">
+                <span class="frame"><img src="assets/photos/memory-15.webp" alt="Ayinke in a green outfit and headwrap" width="720" height="1280" loading="lazy" decoding="async"><span class="card__shine" aria-hidden="true"></span></span>
+              </button>
+            </figure>
+          </li>
+          <li class="card" data-cat="you">
+            <figure class="card__figure">
+              <button class="card__btn" type="button" aria-label="Open photo: A black-and-white photo of Ayinke laughing">
+                <span class="frame"><img src="assets/photos/memory-17.webp" alt="A black-and-white photo of Ayinke laughing" width="720" height="1280" loading="lazy" decoding="async"><span class="card__shine" aria-hidden="true"></span></span>
+              </button>
+            </figure>
+          </li>
+          <li class="card" data-cat="you">
+            <figure class="card__figure">
+              <button class="card__btn" type="button" aria-label="Open photo: Ayinke outdoors in the sunshine">
+                <span class="frame"><img src="assets/photos/memory-18.webp" alt="Ayinke outdoors in the sunshine" width="720" height="1280" loading="lazy" decoding="async"><span class="card__shine" aria-hidden="true"></span></span>
+              </button>
+            </figure>
+          </li>
+          <li class="card" data-cat="you">
+            <figure class="card__figure">
+              <button class="card__btn" type="button" aria-label="Open photo: A black-and-white portrait of Ayinke">
+                <span class="frame"><img src="assets/photos/memory-19.webp" alt="A black-and-white portrait of Ayinke" width="720" height="1280" loading="lazy" decoding="async"><span class="card__shine" aria-hidden="true"></span></span>
+              </button>
+            </figure>
+          </li>
+          <li class="card" data-cat="you">
+            <figure class="card__figure">
+              <button class="card__btn" type="button" aria-label="Open photo: Ayinke in a playful selfie">
+                <span class="frame"><img src="assets/photos/memory-20.webp" alt="Ayinke in a playful selfie" width="720" height="1280" loading="lazy" decoding="async"><span class="card__shine" aria-hidden="true"></span></span>
+              </button>
             </figure>
           </li>
         </ul>
@@ -672,7 +690,7 @@
             <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M9 5l7 7-7 7"/></svg>
           </button>
         </div>
-        <p class="label gallery__counter" aria-hidden="true"><span id="gallery-count">01</span> / <span id="gallery-total">15</span></p>
+        <p class="label gallery__counter" aria-hidden="true"><span id="gallery-count">01</span> / <span id="gallery-total">20</span></p>
       </div>
     </section>
 
@@ -703,7 +721,7 @@
           </div>
 
           <figure class="letter__portrait">
-            <span class="frame"><img id="letter-photo" src="assets/photos/23-letter-ayinke.webp" alt="Ayinke, calm and soft" width="1280" height="1600" loading="lazy" decoding="async"></span>
+            <span class="frame"><img id="letter-photo" src="assets/photos/memory-01.webp" alt="Ayinke in a green outfit" width="809" height="1080" loading="lazy" decoding="async"></span>
           </figure>
 
           <article class="letter__card" id="letter-card" aria-label="Letter to Ayinke">
@@ -883,7 +901,7 @@
           </div>
 
           <figure class="finale__photo" id="finale-photo">
-            <img src="assets/photos/24-finale-us.webp" alt="My favourite photo of the two of us" width="1600" height="1600" loading="lazy" decoding="async">
+            <img src="assets/photos/memory-08.webp" alt="Ayinke and Odarafunmi smiling together" width="810" height="1080" loading="lazy" decoding="async">
           </figure>
 
           <div class="countdown" id="countdown">
@@ -906,6 +924,63 @@
         </div>
       </div>
     </section>
+
+    <details class="surprise-reveal" id="surprise-reveal">
+      <summary class="surprise section" id="surprise-link" aria-controls="moments-mosaic">
+        <span class="container surprise__inner">
+          <span class="label">One more thing</span>
+          <span class="heading" id="surprise-title" role="heading" aria-level="2">A little something for you.</span>
+          <span class="surprise__link">
+            <svg class="surprise__wink" viewBox="0 0 64 64" aria-hidden="true" focusable="false"><circle cx="32" cy="32" r="30" fill="currentColor"/><circle cx="22" cy="26" r="3" fill="var(--wine)"/><path d="M38 27q4-4 8 0M20 40q12 13 24 0" fill="none" stroke="var(--wine)" stroke-width="3.5" stroke-linecap="round"/></svg>
+            <span>My little surprise for you</span>
+          </span>
+        </span>
+      </summary>
+
+    <section class="mosaic section" id="moments-mosaic" aria-labelledby="mosaic-title">
+      <div class="container mosaic__inner">
+        <p class="label">Moments</p>
+        <h2 class="heading" id="mosaic-title" tabindex="-1">Every frame, in motion.</h2>
+        <div class="mosaic__stage" id="mosaic-stage" role="region" aria-label="Photo mosaic" tabindex="0">
+          <button class="mosaic__tile" type="button" data-caption="Us, together." aria-label="Show photo: Us, together." aria-pressed="true"><img src="assets/photos/memory-08.webp" alt="Us, together." width="810" height="1080" loading="lazy" decoding="async"></button>
+          <button class="mosaic__tile" type="button" data-caption="The kind of laugh you cannot plan." aria-label="Show photo: The kind of laugh you cannot plan." aria-pressed="false"><img src="assets/photos/memory-14.webp" alt="The kind of laugh you cannot plan." width="720" height="1280" decoding="async"></button>
+          <button class="mosaic__tile" type="button" data-caption="My favourite place is next to you." aria-label="Show photo: My favourite place is next to you." aria-pressed="false"><img src="assets/photos/memory-06.webp" alt="My favourite place is next to you." width="810" height="1080" loading="lazy" decoding="async"></button>
+          <button class="mosaic__tile" type="button" data-caption="This one, Ayinke. This one." aria-label="Show photo: This one, Ayinke. This one." aria-pressed="false"><img src="assets/photos/memory-04.webp" alt="This one, Ayinke. This one." width="720" height="1280" decoding="async"></button>
+          <button class="mosaic__tile" type="button" data-caption="You make every frame better." aria-label="Show photo: You make every frame better." aria-pressed="false"><img src="assets/photos/memory-10.webp" alt="You make every frame better." width="810" height="1080" loading="lazy" decoding="async"></button>
+          <button class="mosaic__tile" type="button" data-caption="The smile I fell for." aria-label="Show photo: The smile I fell for." aria-pressed="false"><img src="assets/photos/memory-16.webp" alt="The smile I fell for." width="720" height="1280" decoding="async"></button>
+          <button class="mosaic__tile" type="button" data-caption="My person, in my favourite photo." aria-label="Show photo: My person, in my favourite photo." aria-pressed="false"><img src="assets/photos/memory-11.webp" alt="My person, in my favourite photo." width="810" height="1080" loading="lazy" decoding="async"></button>
+          <button class="mosaic__tile" type="button" data-caption="Grace, as always." aria-label="Show photo: Grace, as always." aria-pressed="false"><img src="assets/photos/memory-12.webp" alt="Grace, as always." width="810" height="1080" decoding="async"></button>
+          <button class="mosaic__tile" type="button" data-caption="How I see you every day." aria-label="Show photo: How I see you every day." aria-pressed="false"><img src="assets/photos/memory-01.webp" alt="How I see you every day." width="809" height="1080" decoding="async"></button>
+          <button class="mosaic__tile" type="button" data-caption="Effortless." aria-label="Show photo: Effortless." aria-pressed="false"><img src="assets/photos/memory-02.webp" alt="Effortless." width="809" height="1080" decoding="async"></button>
+          <button class="mosaic__tile" type="button" data-caption="You are beautiful in every way." aria-label="Show photo: You are beautiful in every way." aria-pressed="false"><img src="assets/photos/memory-05.webp" alt="You are beautiful in every way." width="504" height="896" loading="lazy" decoding="async"></button>
+          <button class="mosaic__tile" type="button" data-caption="A moment worth keeping." aria-label="Show photo: A moment worth keeping." aria-pressed="false"><img src="assets/photos/memory-13.webp" alt="A moment worth keeping." width="1266" height="1280" loading="lazy" decoding="async"></button>
+          <button class="mosaic__tile" type="button" data-caption="A little more of you." aria-label="Show photo: A little more of you." aria-pressed="false"><img src="assets/photos/memory-15.webp" alt="A little more of you." width="720" height="1280" loading="lazy" decoding="async"></button>
+          <button class="mosaic__tile" type="button" data-caption="That smile, always." aria-label="Show photo: That smile, always." aria-pressed="false"><img src="assets/photos/memory-17.webp" alt="That smile, always." width="720" height="1280" loading="lazy" decoding="async"></button>
+          <button class="mosaic__tile" type="button" data-caption="The joy you bring." aria-label="Show photo: The joy you bring." aria-pressed="false"><img src="assets/photos/memory-20.webp" alt="The joy you bring." width="720" height="1280" loading="lazy" decoding="async"></button>
+          <div class="mosaic__caption" aria-live="polite" aria-atomic="true"><span id="mosaic-caption">Us, together.</span></div>
+          <div class="mosaic__counter" id="mosaic-counter" aria-hidden="true">01 / 15</div>
+        </div>
+        <div class="mosaic__controls">
+          <button class="mosaic__button" id="mosaic-prev" type="button" aria-label="Previous photo">Previous</button>
+          <button class="mosaic__button mosaic__button--primary" id="mosaic-pause" type="button" aria-label="Pause the gallery">Pause</button>
+          <button class="mosaic__button" id="mosaic-next" type="button" aria-label="Next photo">Next</button>
+          <p class="mosaic__hint">Tap a tile to feature it. Double-tap for a heart. Swipe or use the arrow keys.</p>
+        </div>
+        <label class="mosaic__choose" for="mosaic-picker">Choose a photo
+          <select id="mosaic-picker" aria-label="Choose a photo to feature"></select>
+        </label>
+        <button class="text-btn mosaic__scroll-mode" id="mosaic-scroll-mode" type="button" aria-pressed="false">Explore by scrolling</button>
+        <section class="mosaic__panel" aria-labelledby="mosaic-tune-title">
+          <h3 id="mosaic-tune-title">Tune it</h3>
+          <div class="mosaic__knob"><label for="mosaic-gap">Gap <output id="mosaic-gap-output">6 px</output></label><input id="mosaic-gap" type="range" min="2" max="16" step="1" value="6"></div>
+          <div class="mosaic__knob"><label for="mosaic-radius">Corner radius <output id="mosaic-radius-output">18 px</output></label><input id="mosaic-radius" type="range" min="0" max="40" step="1" value="18"></div>
+          <div class="mosaic__knob"><label for="mosaic-pace">Pace <output id="mosaic-pace-output">2.8 s</output></label><input id="mosaic-pace" type="range" min="1.5" max="5" step="0.1" value="2.8"></div>
+          <div class="mosaic__knob"><label for="mosaic-weight">Hero weight <output id="mosaic-weight-output">100</output></label><input id="mosaic-weight" type="range" min="30" max="200" step="5" value="100"></div>
+        </section>
+      </div>
+    </section>
+
+    </details>
 
   </main>
 
@@ -984,6 +1059,8 @@
   <script src="js/reasons.js"></script>
   <script src="js/press-when.js"></script>
   <script src="js/gallery.js"></script>
+  <script src="js/photos.js?v=20261203-surprise-fix"></script>
+  <script src="js/mosaic.js?v=20261203-surprise-fix"></script>
   <script src="js/letter.js"></script>
   <script src="js/finale.js"></script>
   <script src="js/main.js"></script>

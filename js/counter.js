@@ -32,7 +32,7 @@
   var tiles = [];
 
   /* The scrubber keeps its place across matchMedia rebuilds. */
-  var scrub = { index: 6, measure: null, kill: null };
+  var scrub = { index: 0, measure: null, kill: null };
 
   function describe(tile) {
     var u = UNITS[tile.unit];
@@ -167,25 +167,20 @@
     }
 
     function swapCaption(i) {
-      var old = swap.firstElementChild;
-      var next = document.createElement('div');
+      // There is always one caption. Killing the previous fade also makes
+      // rapid dragging and keyboard presses safe.
+      gsap.killTweensOf(swap);
+      swap.textContent = '';
       var when = document.createElement('p');
       when.className = 'label scrub__when';
       when.textContent = AY.time.format(AY.time.addMonths(AY.time.start, i + 1)) + ' · ' + STOPS[i].when;
       var text = document.createElement('p');
       text.className = 'scrub__caption';
       text.textContent = STOPS[i].text;
-      next.appendChild(when);
-      next.appendChild(text);
+      swap.appendChild(when);
+      swap.appendChild(text);
+      if (!reduce) gsap.fromTo(swap, { opacity: 0, y: 8 }, { opacity: 1, y: 0, duration: 0.3, ease: AY.EASE.soft });
 
-      if (reduce || !old) {
-        swap.textContent = '';
-        swap.appendChild(next);
-        return;
-      }
-      gsap.to(old, { yPercent: -20, autoAlpha: 0, duration: 0.25, ease: 'power2.in', onComplete: function () { old.remove(); } });
-      gsap.fromTo(next, { yPercent: 20, autoAlpha: 0 }, { yPercent: 0, autoAlpha: 1, duration: 0.25, delay: 0.25, ease: AY.EASE.soft });
-      swap.appendChild(next);
     }
 
     // o: {silent, fromDrag}
@@ -197,8 +192,8 @@
       handle.setAttribute('aria-valuenow', String(i + 1));
       handle.setAttribute('aria-valuetext', STOPS[i].name + ', ' + STOPS[i].when.toLowerCase());
       stops.forEach(function (s, k) {
-        s.classList.toggle('is-passed', k <= i);
         s.classList.toggle('is-active', k === i);
+        s.setAttribute('aria-pressed', String(k === i));
       });
       if (o.fromDrag) {
         gsap.to(progress, { scaleX: i / (stops.length - 1), duration: reduce ? 0 : 0.4, ease: 'power3.out', overwrite: true });
@@ -218,7 +213,7 @@
       play.textContent = on ? 'Pause' : 'Walk me through';
       if (!on) return;
       var last = stops.length - 1;
-      if (scrub.index >= last) setIndex(0);
+      setIndex(0);
       (function run() {
         timer = setTimeout(function () {
           if (!playing) return;
@@ -242,6 +237,10 @@
         onRelease: function () { setIndex(Math.round(this.endX / (step || 1)), { fromDrag: true }); }
       })[0];
     }
+
+    stops.forEach(function (stop, i) {
+      env.on(stop, 'click', function () { stopPlay(); setIndex(i); });
+    });
 
     env.on(handle, 'keydown', function (e) {
       var k = e.key;
