@@ -1,0 +1,121 @@
+/*
+  Our story (section 3), archived.
+  Paste this block back into css/styles.css before the "4c. Reasons" block.
+*/
+/* ------------------------------------------------------------
+   4b. Our story
+   ------------------------------------------------------------ */
+.story__timeline {
+  position: relative;
+  margin-top: clamp(2rem, 6vw, 4rem);
+}
+.story__path {
+  position: absolute;
+  left: 0; top: 0;
+  width: 48px; height: 100%;
+  overflow: visible;
+  pointer-events: none;
+}
+.story__path-track { fill: none; stroke: var(--blush); stroke-width: 2; }
+.story__path-progress { fill: none; stroke: var(--rose); stroke-width: 2; stroke-linecap: round; }
+.story__rider {
+  position: absolute;
+  left: 0; top: 0;
+  width: 10px; height: 10px;
+  margin: -5px 0 0 -5px;
+  border-radius: 50%;
+  background: var(--rose);
+  box-shadow: 0 0 0 4px var(--paper);
+  pointer-events: none;
+}
+.story__dot {
+  position: absolute;
+  left: 0; top: 0;
+  width: 14px; height: 14px;
+  margin: -7px 0 0 -7px;
+  border-radius: 50%;
+  background: var(--rose);
+  border: 3px solid var(--paper);
+  pointer-events: none;
+}
+.story__dot::after {
+  content: '';
+  position: absolute;
+  inset: -3px;
+  border-radius: 50%;
+  border: 1px solid var(--blush);
+  transform: scale(var(--ring, 1));
+  opacity: calc((2.6 - var(--ring, 1)) / 1.6);
+}
+.js .story__path, .js .story__rider, .js .story__dot { visibility: hidden; }
+
+.milestone {
+  position: relative;
+  z-index: 0;
+  padding-block: clamp(2.5rem, 6vw, 4rem);
+}
+.milestone::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  background: var(--paper-2);
+  opacity: 0;
+}
+.milestone:nth-child(even)::before { opacity: 1; }
+.milestone__grid { padding-left: calc(var(--gutter) + 2.25rem); }
+.milestone__card { max-width: 26rem; }
+.milestone__date { margin: 0 0 0.75rem; }
+.milestone__title {
+  margin: 0 0 1.25rem;
+  font-size: clamp(1.5rem, 4.5vw, 2.1rem);
+  font-weight: 600;
+  letter-spacing: -0.02em;
+  line-height: 1.15;
+}
+.milestone__photo {
+  appearance: none;
+  display: block;
+  width: 100%;
+  margin: 0 0 1.5rem;
+  padding: 0;
+  border: 0;
+  background: none;
+  cursor: zoom-in;
+  -webkit-tap-highlight-color: transparent;
+}
+.milestone__text { margin: 0; max-width: 36rem; }
+.milestone__photo .frame img {
+  position: absolute;
+  left: 0; top: -9.5%;
+  width: 100%;
+  height: 119%;
+}
+
+.story__end {
+  position: relative;
+  height: clamp(4rem, 8vw, 5.5rem);
+}
+.story__end-heart {
+  position: absolute;
+  left: 24px; top: 50%;
+  width: 34px; height: 34px;
+  margin: -17px 0 0 -17px;
+  overflow: visible;
+  fill: none;
+  stroke: var(--rose);
+  stroke-width: 1.4;
+  stroke-linejoin: round;
+}
+
+@media (min-width: 900px) {
+  .story__path { left: 50%; width: 120px; margin-left: -60px; }
+  .milestone__grid {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) 120px minmax(0, 1fr);
+  }
+  .milestone[data-side="left"] .milestone__card { grid-column: 1; justify-self: end; }
+  .milestone[data-side="right"] .milestone__card { grid-column: 3; justify-self: start; }
+  .story__end-heart { left: 50%; }
+}
+
