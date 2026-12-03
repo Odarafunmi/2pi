@@ -1,0 +1,991 @@
+<!DOCTYPE html>
+<html lang="en" class="no-js">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Seven months of you · For Ayinke</title>
+  <meta name="description" content="A page for Ayinke, on seven months.">
+  <meta name="theme-color" content="#FFFCFB">
+  <meta name="robots" content="noindex, nofollow">
+
+  <script>document.documentElement.className = 'js';</script>
+
+  <link rel="preload" href="assets/fonts/plus-jakarta-sans-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/plus-jakarta-sans-latin-600-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath fill='%23E8506E' d='M12 21s-7.5-4.35-9.3-9.3C1.5 8.1 3.6 5 6.8 5c1.9 0 3.6 1 5.2 2.9C13.6 6 15.3 5 17.2 5c3.2 0 5.3 3.1 4.1 6.7C19.5 16.65 12 21 12 21z'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="css/fonts.css">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+  <!-- Shared SVG shapes -->
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+    <symbol id="i-heart" viewBox="0 0 24 24">
+      <path d="M12 21s-7.5-4.35-9.3-9.3C1.5 8.1 3.6 5 6.8 5c1.9 0 3.6 1 5.2 2.9C13.6 6 15.3 5 17.2 5c3.2 0 5.3 3.1 4.1 6.7C19.5 16.65 12 21 12 21z"/>
+    </symbol>
+  </svg>
+
+  <div class="progress" aria-hidden="true"><span class="progress__bar" id="progress-bar"></span></div>
+
+  <main id="main">
+
+    <!-- ============================================================
+         SECTION 1 · OPENING
+         ============================================================ -->
+    <section class="hero" id="opening" aria-labelledby="hero-title">
+      <div class="hero__glow" aria-hidden="true"></div>
+      <div class="hero__petals" id="hero-petals" aria-hidden="true"></div>
+
+      <div class="container hero__inner">
+        <div class="hero__text">
+          <p class="hero__date">2 December 2026</p>
+          <p class="hero__seven" id="hero-seven" aria-hidden="true">7</p>
+          <h1 class="display hero__title" id="hero-title" data-split-words>Seven months of you.</h1>
+          <p class="hero__sub">Ayinke mi, this page is for you. Take your time. Nothing here is in a hurry.</p>
+        </div>
+        <figure class="hero__portrait">
+          <img id="hero-photo" src="assets/photos/01-opening-ayinke.webp" alt="Ayinke, smiling" width="1280" height="1600" fetchpriority="high" decoding="async">
+        </figure>
+      </div>
+
+      <a class="scroll-hint" href="#time">
+        <span class="scroll-hint__line" aria-hidden="true"></span>
+        <span class="scroll-hint__text">Keep going</span>
+      </a>
+    </section>
+
+    <!-- ============================================================
+         SECTION 2 · TIME TOGETHER
+         ============================================================ -->
+    <section class="section time" id="time" aria-labelledby="time-title">
+      <div class="container container--narrow">
+        <p class="label" data-reveal>Time together</p>
+        <h2 class="heading" id="time-title" data-split-words>Every day counted, and I would count them again.</h2>
+
+        <div class="tiles" id="tiles" role="group" aria-label="Time together, live">
+          <button class="tile" type="button" data-unit="months" aria-label="Months. Tap to count in weeks.">
+            <span class="odo-clip"><span class="odo" aria-hidden="true"></span></span>
+            <span class="tile__label">Months</span>
+          </button>
+          <button class="tile" type="button" data-unit="days" aria-label="Days. Tap to count in total hours.">
+            <span class="odo-clip"><span class="odo" aria-hidden="true"></span></span>
+            <span class="tile__label">Days</span>
+          </button>
+          <button class="tile" type="button" data-unit="hours" aria-label="Hours. Tap to count in total minutes.">
+            <span class="odo-clip"><span class="odo" aria-hidden="true"></span></span>
+            <span class="tile__label">Hours</span>
+          </button>
+          <button class="tile" type="button" data-unit="minutes" aria-label="Minutes. Tap to count in total seconds.">
+            <span class="odo-clip"><span class="odo" aria-hidden="true"></span></span>
+            <span class="tile__label">Minutes</span>
+          </button>
+          <button class="tile tile--wide" type="button" data-unit="seconds" aria-label="Seconds. Tap to count in heartbeats.">
+            <span class="odo-clip"><span class="odo" aria-hidden="true"></span></span>
+            <span class="tile__label">Seconds</span>
+          </button>
+        </div>
+        <p class="tiles__hint" data-reveal>Tap any number to count it another way.</p>
+        <p class="visually-hidden" id="time-live" aria-live="polite"></p>
+
+        <div class="scrub" id="scrub" data-reveal>
+          <div class="scrub__bounds" id="scrub-bounds">
+            <div class="scrub__line" id="scrub-line">
+              <span class="scrub__progress" id="scrub-progress" aria-hidden="true"></span>
+              <span class="scrub__stop" style="--i:0"><span class="scrub__dot"></span><span class="scrub__name">Jun</span></span>
+              <span class="scrub__stop" style="--i:1"><span class="scrub__dot"></span><span class="scrub__name">Jul</span></span>
+              <span class="scrub__stop" style="--i:2"><span class="scrub__dot"></span><span class="scrub__name">Aug</span></span>
+              <span class="scrub__stop" style="--i:3"><span class="scrub__dot"></span><span class="scrub__name">Sep</span></span>
+              <span class="scrub__stop" style="--i:4"><span class="scrub__dot"></span><span class="scrub__name">Oct</span></span>
+              <span class="scrub__stop" style="--i:5"><span class="scrub__dot"></span><span class="scrub__name">Nov</span></span>
+              <span class="scrub__stop" style="--i:6"><span class="scrub__dot"></span><span class="scrub__name">Dec</span></span>
+            </div>
+            <div class="scrub__handle" id="scrub-handle" role="slider" tabindex="0"
+                 aria-label="Month" aria-valuemin="1" aria-valuemax="7" aria-valuenow="7" aria-valuetext="December, month seven"></div>
+          </div>
+
+          <div class="scrub__card">
+            <div class="scrub__swap" id="scrub-swap">
+              <p class="label scrub__when">2 December 2026 · Month seven</p>
+              <p class="scrub__caption">The seventh month. I would choose you again today, and tomorrow.</p>
+            </div>
+          </div>
+
+          <button class="text-btn scrub__play" type="button" id="scrub-play" aria-pressed="false">Walk me through</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 3 · OUR STORY is archived in archive/our-story/ (markup, script, styles, photos).
+         Put it back here when it is ready. -->
+
+    <!-- ============================================================
+         SECTION 4 · WHY IT IS ALWAYS YOU
+         ============================================================ -->
+    <section class="section reasons" id="reasons" aria-labelledby="reasons-title">
+      <div class="container container--narrow">
+        <p class="label" data-reveal>Reasons</p>
+        <h2 class="heading" id="reasons-title" data-split-words>Why it is always you.</h2>
+        <p class="section__intro" data-reveal>Ten reasons, written slowly. Tap one.</p>
+
+        <div class="tracker" id="tracker" data-reveal>
+          <p class="label tracker__text"><span class="tracker__count" id="tracker-count">0</span> of 10 read</p>
+          <span class="tracker__bar" aria-hidden="true"><span class="tracker__fill" id="tracker-fill"></span></span>
+          <svg class="tracker__heart" id="tracker-heart" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#i-heart"/></svg>
+          <button class="text-btn tracker__surprise" type="button" id="surprise">Surprise me</button>
+        </div>
+
+        <ol class="reasons__list" id="reasons-list">
+          <li class="reason">
+            <h3 class="reason__heading">
+              <button class="reason__btn" type="button" aria-expanded="false" aria-controls="reason-panel-1" id="reason-btn-1">
+                <span class="reason__title">You show up</span>
+                <span class="reason__icon" aria-hidden="true"></span>
+              </button>
+            </h3>
+            <div class="reason__panel" id="reason-panel-1" role="region" aria-labelledby="reason-btn-1">
+              <div class="reason__inner"><p>When it matters, you are there. Not loudly, not for applause, just there, with your whole attention. You have shown up for me on days I could not explain what I needed, and you still found the right words or the right silence. That kind of presence is rare, and I do not take it for granted. It is the reason I feel safe being fully myself with you.</p></div>
+            </div>
+            <span class="reason__hair" aria-hidden="true"></span>
+          </li>
+
+          <li class="reason">
+            <h3 class="reason__heading">
+              <button class="reason__btn" type="button" aria-expanded="false" aria-controls="reason-panel-2" id="reason-btn-2">
+                <span class="reason__title">You are an amazing being</span>
+                <span class="reason__icon" aria-hidden="true"></span>
+              </button>
+            </h3>
+            <div class="reason__panel" id="reason-panel-2" role="region" aria-labelledby="reason-btn-2">
+              <div class="reason__inner"><p>I have looked for a bigger word, and there is not one. You carry kindness, strength and humour in the same breath. People are better for being near you, and I am the proof. Every day I get to see who you really are, and every day it is more than I expected. I am proud to stand next to you.</p></div>
+            </div>
+            <span class="reason__hair" aria-hidden="true"></span>
+          </li>
+
+          <li class="reason">
+            <h3 class="reason__heading">
+              <button class="reason__btn" type="button" aria-expanded="false" aria-controls="reason-panel-3" id="reason-btn-3">
+                <span class="reason__title">You know the way to my heart</span>
+                <span class="reason__icon" aria-hidden="true"></span>
+              </button>
+            </h3>
+            <div class="reason__panel" id="reason-panel-3" role="region" aria-labelledby="reason-btn-3">
+              <div class="reason__inner"><p>You never needed a map. You listen to what I say and notice what I do not say. You know when to tease me and when to hold me still. Somehow you found the softest part of me and have never once used it carelessly. That trust is the greatest gift I have been given.</p></div>
+            </div>
+            <span class="reason__hair" aria-hidden="true"></span>
+          </li>
+
+          <li class="reason">
+            <h3 class="reason__heading">
+              <button class="reason__btn" type="button" aria-expanded="false" aria-controls="reason-panel-4" id="reason-btn-4">
+                <span class="reason__title">You are my perfect match</span>
+                <span class="reason__icon" aria-hidden="true"></span>
+              </button>
+            </h3>
+            <div class="reason__panel" id="reason-panel-4" role="region" aria-labelledby="reason-btn-4">
+              <div class="reason__inner"><p>We fit in the small ways: the same pace, the same silences, the same laughter at the wrong moments. We fit in the big ways too: what we want, how we love, what we hope to build. I stopped searching without realising it. With you nothing has to be forced, and that is how I know it is right.</p></div>
+            </div>
+            <span class="reason__hair" aria-hidden="true"></span>
+          </li>
+
+          <li class="reason">
+            <h3 class="reason__heading">
+              <button class="reason__btn" type="button" aria-expanded="false" aria-controls="reason-panel-5" id="reason-btn-5">
+                <span class="reason__title">Your support carried me</span>
+                <span class="reason__icon" aria-hidden="true"></span>
+              </button>
+            </h3>
+            <div class="reason__panel" id="reason-panel-5" role="region" aria-labelledby="reason-btn-5">
+              <div class="reason__inner"><p>You believed in my work before I could see the result. You encouraged me when I doubted my designs, my plans and my future. <span class="slot">[a specific time she supported you]</span> Whatever I build from here, a piece of it stands on your faith in me. Thank you for being my loudest cheerleader and my calmest place.</p></div>
+            </div>
+            <span class="reason__hair" aria-hidden="true"></span>
+          </li>
+
+          <li class="reason">
+            <h3 class="reason__heading">
+              <button class="reason__btn" type="button" aria-expanded="false" aria-controls="reason-panel-6" id="reason-btn-6">
+                <span class="reason__title">Your love is steady</span>
+                <span class="reason__icon" aria-hidden="true"></span>
+              </button>
+            </h3>
+            <div class="reason__panel" id="reason-panel-6" role="region" aria-labelledby="reason-btn-6">
+              <div class="reason__inner"><p>Some love arrives in waves and leaves just as fast. Yours is steady. It is the same on a good day, a tired day and a difficult day, and I can rest inside it. Because of that, I am becoming calmer, kinder and more patient. Your consistency is changing me for the better.</p></div>
+            </div>
+            <span class="reason__hair" aria-hidden="true"></span>
+          </li>
+
+          <li class="reason">
+            <h3 class="reason__heading">
+              <button class="reason__btn" type="button" aria-expanded="false" aria-controls="reason-panel-7" id="reason-btn-7">
+                <span class="reason__title">You make ordinary days special</span>
+                <span class="reason__icon" aria-hidden="true"></span>
+              </button>
+            </h3>
+            <div class="reason__panel" id="reason-panel-7" role="region" aria-labelledby="reason-btn-7">
+              <div class="reason__inner"><p>A call, a voice note, a plate of food shared. With you, small things carry weight. I find myself looking forward to the ordinary parts of the day because you are in them. You have taught me that love is not only the big gestures. It is the thousand small ones, repeated, and you do them all.</p></div>
+            </div>
+            <span class="reason__hair" aria-hidden="true"></span>
+          </li>
+
+          <li class="reason">
+            <h3 class="reason__heading">
+              <button class="reason__btn" type="button" aria-expanded="false" aria-controls="reason-panel-8" id="reason-btn-8">
+                <span class="reason__title">You are beautiful in every way</span>
+                <span class="reason__icon" aria-hidden="true"></span>
+              </button>
+            </h3>
+            <div class="reason__panel" id="reason-panel-8" role="region" aria-labelledby="reason-btn-8">
+              <div class="reason__inner"><p>Outwardly, yes, and I notice it every time. But the beauty I love most is how you carry yourself: your grace, your laugh, the way you care. I see you dressed up and I see you with no effort at all, and I think the same thing both times. I am lucky.</p></div>
+            </div>
+            <span class="reason__hair" aria-hidden="true"></span>
+          </li>
+
+          <li class="reason">
+            <h3 class="reason__heading">
+              <button class="reason__btn" type="button" aria-expanded="false" aria-controls="reason-panel-9" id="reason-btn-9">
+                <span class="reason__title">You make me want to be better</span>
+                <span class="reason__icon" aria-hidden="true"></span>
+              </button>
+            </h3>
+            <div class="reason__panel" id="reason-panel-9" role="region" aria-labelledby="reason-btn-9">
+              <div class="reason__inner"><p>I do not feel pressure from you. I feel inspiration. I want to be more patient, more present and more intentional because of how you love. You make the future feel like something worth preparing for. You have made me braver, and I intend to spend my life earning what you give.</p></div>
+            </div>
+            <span class="reason__hair" aria-hidden="true"></span>
+          </li>
+
+          <li class="reason">
+            <h3 class="reason__heading">
+              <button class="reason__btn" type="button" aria-expanded="false" aria-controls="reason-panel-10" id="reason-btn-10">
+                <span class="reason__title">You are home</span>
+                <span class="reason__icon" aria-hidden="true"></span>
+              </button>
+            </h3>
+            <div class="reason__panel" id="reason-panel-10" role="region" aria-labelledby="reason-btn-10">
+              <div class="reason__inner"><p>Wherever you are is where I want to be. A room turns warm when you walk in. When the world is loud, I think of you and it quiets down. You are my home, my rest and my favourite place to return to. I hope I make you feel exactly the same.</p></div>
+            </div>
+            <span class="reason__hair" aria-hidden="true"></span>
+          </li>
+
+          <li class="reason reason--eleventh" id="reason-eleventh" hidden>
+            <h3 class="reason__heading">
+              <button class="reason__btn" type="button" aria-expanded="false" aria-controls="reason-panel-11" id="reason-btn-11">
+                <span class="reason__title">And this is the eleventh</span>
+                <span class="reason__icon" aria-hidden="true"></span>
+              </button>
+            </h3>
+            <div class="reason__panel" id="reason-panel-11" role="region" aria-labelledby="reason-btn-11">
+              <div class="reason__inner"><p>You read every word. That is the eleventh reason: you pay attention to the things I make for you, and you pay attention to me. Thank you for that. Thank you for all of it, Ayinke mi.</p></div>
+            </div>
+            <span class="reason__hair" aria-hidden="true"></span>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         SECTION 5 · PRESS WHEN
+         ============================================================ -->
+    <section class="section press" id="press" aria-labelledby="press-title">
+      <div class="container">
+        <div class="press__head">
+          <p class="label" data-reveal>Press when</p>
+          <h2 class="heading" id="press-title" data-split-words>Whenever you need me, press.</h2>
+          <p class="section__intro" data-reveal>Nine moments, nine messages. I wrote each one for that exact feeling.</p>
+        </div>
+
+        <ul class="press__grid" id="press-grid">
+          <li class="press__item" style="--moment:#E8506E">
+            <button class="press__btn" type="button" data-moment="heart" aria-label="Open the message for when you miss me">
+              <span class="press__icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" focusable="false"><path d="M12 21s-7.5-4.35-9.3-9.3C1.5 8.1 3.6 5 6.8 5c1.9 0 3.6 1 5.2 2.9C13.6 6 15.3 5 17.2 5c3.2 0 5.3 3.1 4.1 6.7C19.5 16.65 12 21 12 21z"/></svg>
+              </span>
+              <span class="press__dot" aria-hidden="true"></span>
+            </button>
+            <p class="press__caption">When you miss me</p>
+          </li>
+
+          <li class="press__item" style="--moment:#F2B24C">
+            <button class="press__btn" type="button" data-moment="smile" aria-label="Open the message for when you need a smile">
+              <span class="press__icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" focusable="false"><circle cx="12" cy="12" r="9"/><path d="M8.6 14.6c1 1.3 2.1 1.9 3.4 1.9s2.4-.6 3.4-1.9"/><path d="M9 10h.01M15 10h.01"/></svg>
+              </span>
+              <span class="press__dot" aria-hidden="true"></span>
+            </button>
+            <p class="press__caption">When you need a smile</p>
+          </li>
+
+          <li class="press__item" style="--moment:#F59DB0">
+            <button class="press__btn" type="button" data-moment="blush" aria-label="Open the message for when you are sad">
+              <span class="press__icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" focusable="false"><circle cx="12" cy="12" r="9"/><path d="M8.4 10.4c.5-.6 1.2-.6 1.7 0M13.9 10.4c.5-.6 1.2-.6 1.7 0"/><path d="M10.3 15.3c.5.4 1.1.6 1.7.6s1.2-.2 1.7-.6"/><circle cx="7.6" cy="13.4" r="1.1" fill="currentColor" stroke="none"/><circle cx="16.4" cy="13.4" r="1.1" fill="currentColor" stroke="none"/></svg>
+              </span>
+              <span class="press__dot" aria-hidden="true"></span>
+            </button>
+            <p class="press__caption">When you are sad</p>
+          </li>
+
+          <li class="press__item" style="--moment:#3F8F8B">
+            <button class="press__btn" type="button" data-moment="anchor" aria-label="Open the message for when you doubt my love">
+              <span class="press__icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" focusable="false"><circle cx="12" cy="5" r="2"/><path d="M12 7v14M9 11h6M5 14a7 7 0 0 0 14 0"/></svg>
+              </span>
+              <span class="press__dot" aria-hidden="true"></span>
+            </button>
+            <p class="press__caption">When you doubt my love</p>
+          </li>
+
+          <li class="press__item" style="--moment:#3B3F73">
+            <button class="press__btn" type="button" data-moment="moon" aria-label="Open the message for when you cannot sleep">
+              <span class="press__icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" focusable="false"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+              </span>
+              <span class="press__dot" aria-hidden="true"></span>
+            </button>
+            <p class="press__caption">When you cannot sleep</p>
+          </li>
+
+          <li class="press__item" style="--moment:#7FA37A">
+            <button class="press__btn" type="button" data-moment="leaf" aria-label="Open the message for when I have upset you">
+              <span class="press__icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" focusable="false"><path d="M5 19C5 10 10 5 20 5c0 10-5 14-15 14z"/><path d="M5 19c2.5-5 6-9 11-11.5"/></svg>
+              </span>
+              <span class="press__dot" aria-hidden="true"></span>
+            </button>
+            <p class="press__caption">When I have upset you</p>
+          </li>
+
+          <li class="press__item" style="--moment:#8FB4D9">
+            <button class="press__btn" type="button" data-moment="cloud" aria-label="Open the message for when you are overwhelmed">
+              <span class="press__icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" focusable="false"><path d="M7 18h10a4 4 0 0 0 .6-7.96A5.5 5.5 0 0 0 7.2 9.2 4.4 4.4 0 0 0 7 18z"/></svg>
+              </span>
+              <span class="press__dot" aria-hidden="true"></span>
+            </button>
+            <p class="press__caption">When you are overwhelmed</p>
+          </li>
+
+          <li class="press__item" style="--moment:#A58BE6">
+            <button class="press__btn" type="button" data-moment="star" aria-label="Open the message for when you doubt yourself">
+              <span class="press__icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" focusable="false"><path d="M12 3l2.9 5.9 6.5.9-4.7 4.6 1.1 6.5-5.8-3-5.8 3 1.1-6.5L2.6 9.8l6.5-.9z"/></svg>
+              </span>
+              <span class="press__dot" aria-hidden="true"></span>
+            </button>
+            <p class="press__caption">When you doubt yourself</p>
+          </li>
+
+          <li class="press__item" style="--moment:#F28C4B">
+            <button class="press__btn" type="button" data-moment="sun" aria-label="Open the message for when you have good news">
+              <span class="press__icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" focusable="false"><circle cx="12" cy="12" r="4"/><path d="M12 2.5v2.2M12 19.3v2.2M2.5 12h2.2M19.3 12h2.2M5.3 5.3l1.6 1.6M17.1 17.1l1.6 1.6M5.3 18.7l1.6-1.6M17.1 6.9l1.6-1.6"/></svg>
+              </span>
+              <span class="press__dot" aria-hidden="true"></span>
+            </button>
+            <p class="press__caption">When you have good news</p>
+          </li>
+        </ul>
+
+        <div class="press__last" id="press-last" hidden>
+          <button class="press__last-btn" type="button" data-moment="last" aria-label="Open the last message">
+            <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#i-heart"/></svg>
+            <span>Press me last</span>
+          </button>
+        </div>
+      </div>
+
+      <!-- The ten messages live here in the HTML so they read without JavaScript.
+           With JavaScript they are moved into the moment sheet. -->
+      <div class="moments-raw" id="moments-raw">
+
+        <article class="moment" data-moment="heart" style="--moment:#E8506E">
+          <div class="moment__stage" data-stage></div>
+          <p class="moment__hint" data-hint>Tap the heart as many times as you like.</p>
+          <div class="moment__body" data-body>
+            <p>Ayinke mi, if you are pressing this, then you are missing me, and I want you to know the feeling is completely mutual. Right now, wherever you are, a part of my mind is quietly with you. It stays in the middle of my work, my day and my silence. It does not leave.</p>
+            <p>Missing someone is just love with nowhere to go for a moment. So let it be what it is. It means what we have is real enough to be felt when we are apart. I do not see distance as something that weakens us. I see it as proof of how much room you take up in my life, and how glad I am that you do.</p>
+            <p>Close your eyes for a second and picture me. I am smiling, because I am thinking of you. Hold on to that picture, and know I am counting every hour until I see you again. Until then, send me a message, call me, or just keep this page open. I am here, and I am yours.</p>
+            <p class="signature">Odarafunmi Loves Ayinke ❤</p>
+          </div>
+        </article>
+
+        <article class="moment" data-moment="smile" style="--moment:#F2B24C">
+          <div class="moment__stage" data-stage></div>
+          <p class="moment__hint" data-hint>Tap the face.</p>
+          <div class="moment__body" data-body>
+            <p>Hello, beautiful. I am going to guess your day has been heavier than it should be, so I am going to take a few minutes of it back.</p>
+            <p>Remember <span class="slot">[a moment she laughed so hard she could not breathe]</span> I replay that more often than I admit. Your laugh is one of my favourite sounds in the world, and I would take a hundred bad days just to hear it once. So here is my promise: I will keep trying to be the reason it happens.</p>
+            <p>You are allowed to smile today, even if only a little. Not because everything is perfect, but because you are loved, you are capable, and someone out here thinks you are the best thing about his life. That someone is me. You light up a room without trying, and you light up my whole world on purpose.</p>
+            <p>So go on. Let the corners of your mouth go up, just for me. There it is. That is the smile I fell for. Keep it for the rest of the day.</p>
+            <p class="signature">Odarafunmi Loves Ayinke ❤</p>
+          </div>
+        </article>
+
+        <article class="moment" data-moment="blush" style="--moment:#F59DB0">
+          <div class="moment__stage" data-stage></div>
+          <p class="moment__hint" data-hint>Press and hold to warm it up.</p>
+          <div class="moment__body" data-body>
+            <p>I am sorry you are sad. I wish I could be next to you right now, because there is nothing I would rather do than sit with you until it passes. You do not have to explain it or make it make sense. Feelings do not need permission to exist.</p>
+            <p>Here is what I want you to know. Whatever is weighing on you, it does not change who you are to me. You are still strong, still kind, still deeply loved. Sadness is not a flaw in you. It is a sign that you feel things fully, and I love the way your heart works, even when it hurts.</p>
+            <p>Be gentle with yourself today. Drink some water, breathe slowly, and let yourself rest. You do not have to be strong for anyone. With me you never have to perform. I am not going anywhere, and I will hold whatever you hand me.</p>
+            <p>When you feel ready, tell me what happened, or tell me nothing at all. Either way, I am right here. Soon, I will make you blush again. I promise.</p>
+            <p class="signature">Odarafunmi Loves Ayinke ❤</p>
+          </div>
+        </article>
+
+        <article class="moment" data-moment="anchor" style="--moment:#3F8F8B">
+          <div class="moment__stage" data-stage></div>
+          <p class="moment__hint" data-hint>Drag the anchor down.</p>
+          <div class="moment__body" data-body>
+            <p>I need you to hear this clearly, Ayinke mi: my love for you is not in question. If a doubt crept in, I am sorry for any moment that gave it room. That is on me, not on you, and I want to fix it.</p>
+            <p>Love is not only what I say. It is what I choose, quietly, every day. I choose you when it is easy and when it is hard. I choose you when I am busy, when I am tired and when I am not at my best. I chose you seven months ago, and I would choose you again right now.</p>
+            <p>You are not competing with anyone or anything for my heart. You already have it. The doubt is a visitor, not the truth. If you ever feel unsure, please ask me, and I will tell you, over and over, as many times as you need. I would rather repeat myself a thousand times than let you carry that thought alone.</p>
+            <p>I love you. Not a little. Not for now. Completely, and for a long time to come.</p>
+            <p class="signature">Odarafunmi Loves Ayinke ❤</p>
+          </div>
+        </article>
+
+        <article class="moment" data-moment="moon" style="--moment:#3B3F73">
+          <div class="moment__stage" data-stage></div>
+          <p class="moment__hint" data-hint>Breathe with the circle.</p>
+          <div class="moment__body" data-body>
+            <p>It is late, and your mind will not slow down. Let me sit with you for a minute. Whatever is circling in your head tonight can wait until morning, because nothing important gets solved at this hour, and you are far too precious to be fighting your thoughts in the dark.</p>
+            <p>Take a breath in through your nose, hold it gently, and let it go slowly. Do it again. With every breath out, let one worry leave. You do not have to carry tomorrow tonight.</p>
+            <p>Think of one good thing from today, however small, and hold it. Then think about the fact that you are loved, by me, in a way that does not switch off when the lights do. Even when you are asleep, I am thinking of you.</p>
+            <p>You did enough today. You are enough. Close your eyes and let your body grow heavy. I will be here when you wake up, and I will be the first thing on your mind, as you are on mine. Goodnight, my love. Sleep well.</p>
+            <p class="signature">Odarafunmi Loves Ayinke ❤</p>
+          </div>
+        </article>
+
+        <article class="moment" data-moment="leaf" style="--moment:#7FA37A">
+          <div class="moment__stage" data-stage></div>
+          <p class="moment__hint" data-hint></p>
+          <div class="moment__body" data-body>
+            <p>If you are pressing this, then I have hurt you, and I am sorry. I am not going to hide behind an excuse or explain it away. You deserve better than a defensive answer from me, and I would rather be honest than comfortable.</p>
+            <p>I know that when I upset you, it is not only about what I said or did. It is about how it made you feel, and your feelings are valid whether or not I understood them in the moment. I am learning to listen first, and to understand before I respond. Thank you for being patient with me while I learn.</p>
+            <p>I promise to do better. Not with grand speeches, but with small, steady changes you can actually see. I want you to feel safe telling me when something is wrong, and I want you to know I will never make you regret it.</p>
+            <p>Take the time you need. When you are ready to talk, I will listen with my whole heart. You are too important to me to lose over something I can fix. I love you, and I am sorry.</p>
+            <p class="signature">Odarafunmi Loves Ayinke ❤</p>
+          </div>
+        </article>
+
+        <article class="moment" data-moment="cloud" style="--moment:#8FB4D9">
+          <div class="moment__stage" data-stage></div>
+          <p class="moment__hint" data-hint>Swipe the cloud away.</p>
+          <div class="moment__body" data-body>
+            <p>Stop for a moment. Breathe. You are carrying too much, and you do not have to carry it all at once. The list in your head is not going to disappear by being stared at, so let us make it smaller together.</p>
+            <p>Pick one thing. Just one. The easiest, or the most urgent. Do that, and leave the rest. You have handled every hard day you have ever had, and you will handle this one too. Not because you are made of steel, but because you are resilient, intelligent and far more capable than your tired mind is telling you right now.</p>
+            <p>It is okay to rest. Rest is not quitting, it is part of finishing. Drink some water, step outside for two minutes, and give yourself permission to be human.</p>
+            <p>And remember that you are not doing this alone. If it is heavy, hand some of it to me. I would be honoured to help. This cloud will pass, Ayinke mi, and I will be standing next to you when the sun comes out.</p>
+            <p class="signature">Odarafunmi Loves Ayinke ❤</p>
+          </div>
+        </article>
+
+        <article class="moment" data-moment="star" style="--moment:#A58BE6">
+          <div class="moment__stage" data-stage></div>
+          <p class="moment__hint" data-hint>Light all seven stars.</p>
+          <div class="moment__body" data-body>
+            <p>I wish you could see yourself through my eyes for just one minute. You would never doubt yourself again.</p>
+            <p>I see a woman who works hard, loves deeply and keeps going even when it is difficult. I see someone whose kindness is not a performance, and whose strength is quiet but real. I see <span class="slot">[something specific she is great at]</span> None of that is small, and none of it is an accident.</p>
+            <p>When doubt speaks, remember that it is a voice, not a fact. You are allowed to be unfinished and still be worthy. Nobody has it all figured out, and the ones who pretend they do are simply better at hiding it. You are growing, and growth is never a straight line.</p>
+            <p>You do not have to prove anything to me. I believe in you completely, and I always have. Whatever you are aiming at, aim at it. I will be right behind you, cheering the loudest.</p>
+            <p>You are a star, Ayinke. Do not let anyone, including your own mind, tell you otherwise.</p>
+            <p class="signature">Odarafunmi Loves Ayinke ❤</p>
+          </div>
+        </article>
+
+        <article class="moment" data-moment="sun" style="--moment:#F28C4B">
+          <div class="moment__stage" data-stage></div>
+          <p class="moment__hint" data-hint>Tap the seven.</p>
+          <div class="moment__body" data-body>
+            <p>Tell me everything. I already know I am going to be proud, because I am proud of most things you do, but I want to hear it in your own words, with all the detail.</p>
+            <p>Whatever you have achieved, big or small, I want you to stop and enjoy it properly. You work hard, and you do not always give yourself credit. So today, take the credit. You earned every bit of it.</p>
+            <p>I love watching you win. It is one of my favourite things in the world: the joy on your face, the way your whole mood lifts, the way you try to act calm and cannot. I want to be there for all of your wins, and I intend to be.</p>
+            <p>Let us celebrate. Dinner, a call, a dance in the kitchen, whatever you like. You choose, and I will make it happen. Congratulations, my love. The sun looks good on you.</p>
+            <p class="signature">Odarafunmi Loves Ayinke ❤</p>
+          </div>
+        </article>
+
+        <article class="moment" data-moment="last" style="--moment:#E8506E">
+          <div class="moment__stage" data-stage></div>
+          <p class="moment__hint" data-hint></p>
+          <div class="moment__body" data-body>
+            <p>You pressed every single one. Which means you wanted to see how much I had thought about you, and the answer is: all of it. These nine are only the moments I could think to write. There are a hundred more I would be glad to be there for.</p>
+            <p>Wherever you are and whatever you feel, there is a place for it with me. I love you through the missing, the smiling, the sadness, the doubt, the sleepless nights, the mistakes, the heavy days and the wins. That is not a list I memorised. It is simply the shape of how I love you.</p>
+            <p>Come back to this page whenever you need it. It will be here, and so will I.</p>
+            <p class="signature">Odarafunmi Loves Ayinke ❤</p>
+          </div>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- ============================================================
+         SECTION 6 · GALLERY
+         ============================================================ -->
+    <section class="section gallery" id="gallery" aria-labelledby="gallery-title">
+      <div class="container gallery__head">
+        <p class="label" data-reveal>Gallery</p>
+        <h2 class="heading" id="gallery-title" data-split-words>Frames I would keep forever.</h2>
+        <p class="section__intro" data-reveal>Double-tap any photo to send me a heart.</p>
+
+        <div class="gallery__controls">
+          <div class="chips" role="group" aria-label="Filter photos">
+            <button class="chip is-active" type="button" data-filter="all" aria-pressed="true">All</button>
+            <button class="chip" type="button" data-filter="us" aria-pressed="false">Us</button>
+            <button class="chip" type="button" data-filter="you" aria-pressed="false">You</button>
+          </div>
+          <button class="text-btn gallery__shuffle" type="button" id="gallery-shuffle">Shuffle</button>
+          <p class="label gallery__hearts" aria-live="polite">Hearts sent: <span id="gallery-hearts">0</span></p>
+        </div>
+      </div>
+
+      <div class="gallery__scroller" id="gallery-scroller" tabindex="0" role="region" aria-label="Photos">
+        <ul class="gallery__track" id="gallery-track">
+          <li class="card" data-cat="us">
+            <figure class="card__figure">
+              <button class="card__btn" type="button" aria-label="Open photo: Us, unposed.">
+                <span class="frame"><img src="assets/photos/08-us-01.webp" alt="Us, unposed." width="1280" height="1600" loading="lazy" decoding="async"><span class="card__shine" aria-hidden="true"></span></span>
+              </button>
+              <figcaption class="card__caption">Us, unposed.</figcaption>
+            </figure>
+          </li>
+          <li class="card" data-cat="us">
+            <figure class="card__figure">
+              <button class="card__btn" type="button" aria-label="Open photo: The kind of laugh you cannot plan.">
+                <span class="frame"><img src="assets/photos/09-us-02.webp" alt="The kind of laugh you cannot plan." width="1280" height="1600" loading="lazy" decoding="async"><span class="card__shine" aria-hidden="true"></span></span>
+              </button>
+              <figcaption class="card__caption">The kind of laugh you cannot plan.</figcaption>
+            </figure>
+          </li>
+          <li class="card" data-cat="you">
+            <figure class="card__figure">
+              <button class="card__btn" type="button" aria-label="Open photo: This one, Ayinke. This one.">
+                <span class="frame"><img src="assets/photos/18-you-01.webp" alt="This one, Ayinke. This one." width="1280" height="1600" loading="lazy" decoding="async"><span class="card__shine" aria-hidden="true"></span></span>
+              </button>
+              <figcaption class="card__caption">This one, Ayinke. This one.</figcaption>
+            </figure>
+          </li>
+          <li class="card" data-cat="us">
+            <figure class="card__figure">
+              <button class="card__btn" type="button" aria-label="Open photo: My favourite place is next to you.">
+                <span class="frame"><img src="assets/photos/10-us-03.webp" alt="My favourite place is next to you." width="1280" height="1600" loading="lazy" decoding="async"><span class="card__shine" aria-hidden="true"></span></span>
+              </button>
+              <figcaption class="card__caption">My favourite place is next to you.</figcaption>
+            </figure>
+          </li>
+          <li class="card" data-cat="us">
+            <figure class="card__figure">
+              <button class="card__btn" type="button" aria-label="Open photo: where this was taken">
+                <span class="frame"><img src="assets/photos/11-us-04.webp" alt="A photo of us together" width="1280" height="1600" loading="lazy" decoding="async"><span class="card__shine" aria-hidden="true"></span></span>
+              </button>
+              <figcaption class="card__caption"><span class="slot">[where this was taken]</span></figcaption>
+            </figure>
+          </li>
+          <li class="card" data-cat="you">
+            <figure class="card__figure">
+              <button class="card__btn" type="button" aria-label="Open photo: Effortless.">
+                <span class="frame"><img src="assets/photos/19-you-02.webp" alt="Effortless." width="1280" height="1600" loading="lazy" decoding="async"><span class="card__shine" aria-hidden="true"></span></span>
+              </button>
+              <figcaption class="card__caption">Effortless.</figcaption>
+            </figure>
+          </li>
+          <li class="card" data-cat="us">
+            <figure class="card__figure">
+              <button class="card__btn" type="button" aria-label="Open photo: Dressed up and still looking at you.">
+                <span class="frame"><img src="assets/photos/12-us-05.webp" alt="Dressed up and still looking at you." width="1280" height="1600" loading="lazy" decoding="async"><span class="card__shine" aria-hidden="true"></span></span>
+              </button>
+              <figcaption class="card__caption">Dressed up and still looking at you.</figcaption>
+            </figure>
+          </li>
+          <li class="card" data-cat="us">
+            <figure class="card__figure">
+              <button class="card__btn" type="button" aria-label="Open photo: Quiet days are the best days.">
+                <span class="frame"><img src="assets/photos/13-us-06.webp" alt="Quiet days are the best days." width="1280" height="1600" loading="lazy" decoding="async"><span class="card__shine" aria-hidden="true"></span></span>
+              </button>
+              <figcaption class="card__caption">Quiet days are the best days.</figcaption>
+            </figure>
+          </li>
+          <li class="card" data-cat="you">
+            <figure class="card__figure">
+              <button class="card__btn" type="button" aria-label="Open photo: The smile I fell for.">
+                <span class="frame"><img src="assets/photos/20-you-03.webp" alt="The smile I fell for." width="1280" height="1600" loading="lazy" decoding="async"><span class="card__shine" aria-hidden="true"></span></span>
+              </button>
+              <figcaption class="card__caption">The smile I fell for.</figcaption>
+            </figure>
+          </li>
+          <li class="card" data-cat="us">
+            <figure class="card__figure">
+              <button class="card__btn" type="button" aria-label="Open photo: You make every frame better.">
+                <span class="frame"><img src="assets/photos/14-us-07.webp" alt="You make every frame better." width="1280" height="1600" loading="lazy" decoding="async"><span class="card__shine" aria-hidden="true"></span></span>
+              </button>
+              <figcaption class="card__caption">You make every frame better.</figcaption>
+            </figure>
+          </li>
+          <li class="card" data-cat="us">
+            <figure class="card__figure">
+              <button class="card__btn" type="button" aria-label="Open photo: Proof that we are happy.">
+                <span class="frame"><img src="assets/photos/15-us-08.webp" alt="Proof that we are happy." width="1280" height="1600" loading="lazy" decoding="async"><span class="card__shine" aria-hidden="true"></span></span>
+              </button>
+              <figcaption class="card__caption">Proof that we are happy.</figcaption>
+            </figure>
+          </li>
+          <li class="card" data-cat="you">
+            <figure class="card__figure">
+              <button class="card__btn" type="button" aria-label="Open photo: Grace, as always.">
+                <span class="frame"><img src="assets/photos/21-you-04.webp" alt="Grace, as always." width="1280" height="1600" loading="lazy" decoding="async"><span class="card__shine" aria-hidden="true"></span></span>
+              </button>
+              <figcaption class="card__caption">Grace, as always.</figcaption>
+            </figure>
+          </li>
+          <li class="card" data-cat="us">
+            <figure class="card__figure">
+              <button class="card__btn" type="button" aria-label="Open photo: Same smile, different day.">
+                <span class="frame"><img src="assets/photos/16-us-09.webp" alt="Same smile, different day." width="1280" height="1600" loading="lazy" decoding="async"><span class="card__shine" aria-hidden="true"></span></span>
+              </button>
+              <figcaption class="card__caption">Same smile, different day.</figcaption>
+            </figure>
+          </li>
+          <li class="card" data-cat="us">
+            <figure class="card__figure">
+              <button class="card__btn" type="button" aria-label="Open photo: My person, in my favourite photo.">
+                <span class="frame"><img src="assets/photos/17-us-10.webp" alt="My person, in my favourite photo." width="1280" height="1600" loading="lazy" decoding="async"><span class="card__shine" aria-hidden="true"></span></span>
+              </button>
+              <figcaption class="card__caption">My person, in my favourite photo.</figcaption>
+            </figure>
+          </li>
+          <li class="card" data-cat="you">
+            <figure class="card__figure">
+              <button class="card__btn" type="button" aria-label="Open photo: How I see you every day.">
+                <span class="frame"><img src="assets/photos/22-you-05.webp" alt="How I see you every day." width="1280" height="1600" loading="lazy" decoding="async"><span class="card__shine" aria-hidden="true"></span></span>
+              </button>
+              <figcaption class="card__caption">How I see you every day.</figcaption>
+            </figure>
+          </li>
+        </ul>
+      </div>
+
+      <div class="container gallery__foot">
+        <div class="gallery__nav">
+          <button class="icon-btn" type="button" id="gallery-prev" aria-label="Previous photo">
+            <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M15 5l-7 7 7 7"/></svg>
+          </button>
+          <button class="icon-btn" type="button" id="gallery-next" aria-label="Next photo">
+            <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M9 5l7 7-7 7"/></svg>
+          </button>
+        </div>
+        <p class="label gallery__counter" aria-hidden="true"><span id="gallery-count">01</span> / <span id="gallery-total">15</span></p>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         SECTION 7 · THE LETTER
+         ============================================================ -->
+    <section class="section letter" id="letter" aria-labelledby="letter-title">
+      <div class="container">
+        <h2 class="label letter__label" id="letter-title" data-reveal>A letter</h2>
+
+        <div class="letter__layout">
+
+          <div class="letter__stage" id="letter-stage">
+            <div class="envelope" id="envelope">
+              <div class="envelope__back" aria-hidden="true"></div>
+              <div class="envelope__sheet" id="envelope-sheet" aria-hidden="true">
+                <span></span><span></span><span></span>
+              </div>
+              <div class="envelope__front" aria-hidden="true"></div>
+              <div class="envelope__flap" id="envelope-flap" aria-hidden="true"></div>
+              <button class="seal" type="button" id="seal" aria-label="Open the letter">
+                <span class="seal__half seal__half--l" aria-hidden="true"><span class="seal__letter">A</span></span>
+                <span class="seal__half seal__half--r" aria-hidden="true"><span class="seal__letter">A</span></span>
+              </button>
+            </div>
+            <p class="letter__caption">Tap the seal.</p>
+            <button class="text-btn letter__skip" type="button" id="letter-skip">Skip the envelope</button>
+          </div>
+
+          <figure class="letter__portrait">
+            <span class="frame"><img id="letter-photo" src="assets/photos/23-letter-ayinke.webp" alt="Ayinke, calm and soft" width="1280" height="1600" loading="lazy" decoding="async"></span>
+          </figure>
+
+          <article class="letter__card" id="letter-card" aria-label="Letter to Ayinke">
+            <span class="letter__line" id="letter-line" aria-hidden="true"></span>
+            <div class="letter__text" id="letter-text">
+              <p>Ayinke mi,</p>
+              <p>I have started this letter many times tonight, and every time the words fall short of you. That is the truth I keep coming back to. I know how to design, and I know how to arrange things so they feel right, but I do not know how to arrange words so they hold what you mean to me. So I am going to be simple and honest.</p>
+              <p>Seven months ago, my life gained a new centre, and it was you. I did not plan for it. I did not know how much room I had been leaving for someone like you until you stepped into it as if it had always been yours. <span class="slot">[a small detail of how it felt in the beginning]</span></p>
+              <p>You are an <mark class="mark">amazing being</mark>. I say it often because it is the closest I can get to the truth. You are gentle without being weak, strong without being hard, and generous in a way that asks for nothing back. You are the <mark class="mark">perfect match</mark> for me, not because we are the same, but because where I am rough, you are patient, and where I am unsure, you are certain about me.</p>
+              <p>You have been a <mark class="mark">great support</mark> in ways you may not even realise. You listened to my plans when they were still half-formed. You believed in my work before it had proof. You stayed steady on the days I was anything but. <span class="slot">[a specific moment]</span> When I think about the person I am becoming, I see your fingerprints all over it.</p>
+              <p>You know <mark class="mark">the way to my heart</mark>. You always have. You find it in the way you say my name, in the way you check on me without making a fuss, in the small attentions nobody else would notice. I have never felt so understood, and I have never felt so safe being understood.</p>
+              <p>I want you to know what I see when I look at you. I see someone I admire. I see someone I trust. I see someone I can rest beside, and also someone who makes me want to rise. That combination is rare, and I know it.</p>
+              <p>I am not perfect, and I will not pretend to be. I will get things wrong. But I promise you this: I will keep learning you. I will keep showing up. I will keep choosing you, in the loud moments and the quiet ones, in the easy seasons and in the ones that test us.</p>
+              <p>Thank you for loving me the way you do. Thank you for your patience, your laughter, your care and your belief. Thank you for being exactly who you are.</p>
+              <p>Here is to seven months, to the months ahead, and to a love that keeps growing quietly and surely.</p>
+              <p>Always yours,</p>
+              <p class="signature signature--letter" id="letter-signature">Odarafunmi Loves Ayinke ❤</p>
+              <p class="letter__ps">P.S. Today, and every day: I love you.<svg class="letter__heart" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 21s-7.5-4.35-9.3-9.3C1.5 8.1 3.6 5 6.8 5c1.9 0 3.6 1 5.2 2.9C13.6 6 15.3 5 17.2 5c3.2 0 5.3 3.1 4.1 6.7C19.5 16.65 12 21 12 21z"/></svg></p>
+            </div>
+            <button class="text-btn letter__again" type="button" id="letter-again">Read it again</button>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         SECTION 8 · PROMISES AND FINALE
+         ============================================================ -->
+    <section class="section finale" id="promises" aria-labelledby="promises-title">
+      <div class="container">
+        <div class="finale__head">
+          <p class="label" data-reveal>Seven promises</p>
+          <h2 class="heading" id="promises-title" data-split-words>One lantern for every month.</h2>
+          <p class="section__intro" data-reveal>Tap each one to light it.</p>
+        </div>
+
+        <div class="lanterns" id="lanterns">
+          <div class="lanterns__row">
+            <button class="lantern" type="button" data-promise="0" style="--drop:0.5rem" aria-label="Light promise 1 of 7" aria-pressed="false">
+              <span class="lantern__halo" aria-hidden="true"></span>
+              <svg class="lantern__svg" viewBox="0 0 80 120" aria-hidden="true" focusable="false">
+                <defs><linearGradient id="lantern-lit" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#F9C9D4"/><stop offset="1" stop-color="#E8506E"/></linearGradient></defs>
+                <path class="lantern__body" d="M28 28C13 42 13 78 28 92h24c15-14 15-50 0-64z"/>
+                <path class="lantern__lit" d="M28 28C13 42 13 78 28 92h24c15-14 15-50 0-64z" fill="url(#lantern-lit)"/>
+                <path class="lantern__rib" d="M34 28c-7 16-7 48 0 64M40 28v64M46 28c7 16 7 48 0 64"/>
+                <rect class="lantern__cap" x="27" y="22" width="26" height="6" rx="2"/>
+                <rect class="lantern__cap" x="29" y="92" width="22" height="5" rx="2"/>
+                <path class="lantern__tassel" d="M40 97v13"/>
+              </svg>
+            </button>
+            <button class="lantern" type="button" data-promise="1" style="--drop:2.4rem" aria-label="Light promise 2 of 7" aria-pressed="false">
+              <span class="lantern__halo" aria-hidden="true"></span>
+              <svg class="lantern__svg" viewBox="0 0 80 120" aria-hidden="true" focusable="false">
+                <path class="lantern__body" d="M28 28C13 42 13 78 28 92h24c15-14 15-50 0-64z"/>
+                <path class="lantern__lit" d="M28 28C13 42 13 78 28 92h24c15-14 15-50 0-64z" fill="url(#lantern-lit)"/>
+                <path class="lantern__rib" d="M34 28c-7 16-7 48 0 64M40 28v64M46 28c7 16 7 48 0 64"/>
+                <rect class="lantern__cap" x="27" y="22" width="26" height="6" rx="2"/>
+                <rect class="lantern__cap" x="29" y="92" width="22" height="5" rx="2"/>
+                <path class="lantern__tassel" d="M40 97v13"/>
+              </svg>
+            </button>
+            <button class="lantern" type="button" data-promise="2" style="--drop:1.2rem" aria-label="Light promise 3 of 7" aria-pressed="false">
+              <span class="lantern__halo" aria-hidden="true"></span>
+              <svg class="lantern__svg" viewBox="0 0 80 120" aria-hidden="true" focusable="false">
+                <path class="lantern__body" d="M28 28C13 42 13 78 28 92h24c15-14 15-50 0-64z"/>
+                <path class="lantern__lit" d="M28 28C13 42 13 78 28 92h24c15-14 15-50 0-64z" fill="url(#lantern-lit)"/>
+                <path class="lantern__rib" d="M34 28c-7 16-7 48 0 64M40 28v64M46 28c7 16 7 48 0 64"/>
+                <rect class="lantern__cap" x="27" y="22" width="26" height="6" rx="2"/>
+                <rect class="lantern__cap" x="29" y="92" width="22" height="5" rx="2"/>
+                <path class="lantern__tassel" d="M40 97v13"/>
+              </svg>
+            </button>
+            <button class="lantern" type="button" data-promise="3" style="--drop:3.2rem" aria-label="Light promise 4 of 7" aria-pressed="false">
+              <span class="lantern__halo" aria-hidden="true"></span>
+              <svg class="lantern__svg" viewBox="0 0 80 120" aria-hidden="true" focusable="false">
+                <path class="lantern__body" d="M28 28C13 42 13 78 28 92h24c15-14 15-50 0-64z"/>
+                <path class="lantern__lit" d="M28 28C13 42 13 78 28 92h24c15-14 15-50 0-64z" fill="url(#lantern-lit)"/>
+                <path class="lantern__rib" d="M34 28c-7 16-7 48 0 64M40 28v64M46 28c7 16 7 48 0 64"/>
+                <rect class="lantern__cap" x="27" y="22" width="26" height="6" rx="2"/>
+                <rect class="lantern__cap" x="29" y="92" width="22" height="5" rx="2"/>
+                <path class="lantern__tassel" d="M40 97v13"/>
+              </svg>
+            </button>
+          </div>
+          <div class="lanterns__row">
+            <button class="lantern" type="button" data-promise="4" style="--drop:0.9rem" aria-label="Light promise 5 of 7" aria-pressed="false">
+              <span class="lantern__halo" aria-hidden="true"></span>
+              <svg class="lantern__svg" viewBox="0 0 80 120" aria-hidden="true" focusable="false">
+                <path class="lantern__body" d="M28 28C13 42 13 78 28 92h24c15-14 15-50 0-64z"/>
+                <path class="lantern__lit" d="M28 28C13 42 13 78 28 92h24c15-14 15-50 0-64z" fill="url(#lantern-lit)"/>
+                <path class="lantern__rib" d="M34 28c-7 16-7 48 0 64M40 28v64M46 28c7 16 7 48 0 64"/>
+                <rect class="lantern__cap" x="27" y="22" width="26" height="6" rx="2"/>
+                <rect class="lantern__cap" x="29" y="92" width="22" height="5" rx="2"/>
+                <path class="lantern__tassel" d="M40 97v13"/>
+              </svg>
+            </button>
+            <button class="lantern" type="button" data-promise="5" style="--drop:2.8rem" aria-label="Light promise 6 of 7" aria-pressed="false">
+              <span class="lantern__halo" aria-hidden="true"></span>
+              <svg class="lantern__svg" viewBox="0 0 80 120" aria-hidden="true" focusable="false">
+                <path class="lantern__body" d="M28 28C13 42 13 78 28 92h24c15-14 15-50 0-64z"/>
+                <path class="lantern__lit" d="M28 28C13 42 13 78 28 92h24c15-14 15-50 0-64z" fill="url(#lantern-lit)"/>
+                <path class="lantern__rib" d="M34 28c-7 16-7 48 0 64M40 28v64M46 28c7 16 7 48 0 64"/>
+                <rect class="lantern__cap" x="27" y="22" width="26" height="6" rx="2"/>
+                <rect class="lantern__cap" x="29" y="92" width="22" height="5" rx="2"/>
+                <path class="lantern__tassel" d="M40 97v13"/>
+              </svg>
+            </button>
+            <button class="lantern" type="button" data-promise="6" style="--drop:1.6rem" aria-label="Light promise 7 of 7" aria-pressed="false">
+              <span class="lantern__halo" aria-hidden="true"></span>
+              <svg class="lantern__svg" viewBox="0 0 80 120" aria-hidden="true" focusable="false">
+                <path class="lantern__body" d="M28 28C13 42 13 78 28 92h24c15-14 15-50 0-64z"/>
+                <path class="lantern__lit" d="M28 28C13 42 13 78 28 92h24c15-14 15-50 0-64z" fill="url(#lantern-lit)"/>
+                <path class="lantern__rib" d="M34 28c-7 16-7 48 0 64M40 28v64M46 28c7 16 7 48 0 64"/>
+                <rect class="lantern__cap" x="27" y="22" width="26" height="6" rx="2"/>
+                <rect class="lantern__cap" x="29" y="92" width="22" height="5" rx="2"/>
+                <path class="lantern__tassel" d="M40 97v13"/>
+              </svg>
+            </button>
+          </div>
+        </div>
+
+        <div class="promise" id="promise">
+          <p class="label promise__tracker"><span id="promise-count">0</span> of 7 lit</p>
+          <div class="promise__card">
+            <div class="promise__swap" id="promise-swap">
+              <p class="promise__empty">Each lantern holds one promise. Light the first to read it.</p>
+              <article class="promise__item" data-promise="0" hidden>
+                <h3 class="promise__title">I will listen first.</h3>
+                <p class="promise__text">Before I defend myself, before I answer, I will listen. I want you to feel heard every time, even when we disagree.</p>
+              </article>
+              <article class="promise__item" data-promise="1" hidden>
+                <h3 class="promise__title">I will show up.</h3>
+                <p class="promise__text">Not only on the special days. On the ordinary Tuesday, on the tired Sunday, on the day nobody is watching.</p>
+              </article>
+              <article class="promise__item" data-promise="2" hidden>
+                <h3 class="promise__title">I will be honest with you.</h3>
+                <p class="promise__text">Even when it is uncomfortable. You deserve the truth said kindly, and I will always choose that over a comfortable silence.</p>
+              </article>
+              <article class="promise__item" data-promise="3" hidden>
+                <h3 class="promise__title">I will protect your peace.</h3>
+                <p class="promise__text">Your calm matters to me. I will not add noise to your life, and I will do my part to keep what we have steady.</p>
+              </article>
+              <article class="promise__item" data-promise="4" hidden>
+                <h3 class="promise__title">I will celebrate you loudly.</h3>
+                <p class="promise__text">Your wins are my wins. I will cheer for you with my whole chest, in public and in private.</p>
+              </article>
+              <article class="promise__item" data-promise="5" hidden>
+                <h3 class="promise__title">I will keep growing.</h3>
+                <p class="promise__text">For me, for you and for us. I will work on my patience, my habits and my future, so you can be proud of the man beside you.</p>
+              </article>
+              <article class="promise__item" data-promise="6" hidden>
+                <h3 class="promise__title">I will keep choosing you.</h3>
+                <p class="promise__text">Today, tomorrow and on the days it would be easier not to. My choice has not changed, and it will not.</p>
+              </article>
+            </div>
+          </div>
+          <a class="text-btn finale__skip" href="#finale" id="finale-skip">Skip to the finale</a>
+        </div>
+
+        <div class="finale__content" id="finale">
+          <div class="finale__heart-wrap">
+            <span class="finale__ring" id="finale-ring" aria-hidden="true"></span>
+            <button class="finale__heart" type="button" id="finale-heart" aria-label="Press the heart">
+              <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><use href="#i-heart"/></svg>
+            </button>
+            <p class="label finale__heart-label">Press the heart</p>
+          </div>
+
+          <div class="finale__message" id="finale-message">
+            <p>Happy seven months, my love.</p>
+            <p>Thank you for every message, every laugh, every quiet moment and every time you chose patience with me. You have made these seven months the best of my life, and I do not say that lightly.</p>
+            <p>I do not know everything the future holds. I know that I want you in it, and I know I will spend it showing you, in small ways and big ones, that you were the right choice. You are my best friend, my peace, my perfect match and my favourite person.</p>
+            <p>Here is to month eight, and every month after it. I will be right here, with my hand in yours.</p>
+            <p>Forever yours,</p>
+            <p class="signature signature--finale" id="finale-signature">Odarafunmi Loves Ayinke ❤</p>
+          </div>
+
+          <figure class="finale__photo" id="finale-photo">
+            <img src="assets/photos/24-finale-us.webp" alt="My favourite photo of the two of us" width="1600" height="1600" loading="lazy" decoding="async">
+          </figure>
+
+          <div class="countdown" id="countdown">
+            <p class="label countdown__label">Until month eight.</p>
+            <div class="countdown__tiles">
+              <div class="countdown__tile">
+                <span class="odo-clip"><span class="odo" id="countdown-days" aria-hidden="true"></span></span>
+                <span class="countdown__unit">Days</span>
+              </div>
+              <div class="countdown__tile">
+                <span class="odo-clip"><span class="odo" id="countdown-hours" aria-hidden="true"></span></span>
+                <span class="countdown__unit">Hours</span>
+              </div>
+            </div>
+            <p class="visually-hidden" id="countdown-live" aria-live="polite"></p>
+            <p class="countdown__static">Month eight begins on 2 January 2027.</p>
+          </div>
+
+          <button class="text-btn finale__replay" type="button" id="replay">Replay from the start</button>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ============================================================
+       OVERLAYS
+       ============================================================ -->
+
+  <!-- The gate -->
+  <div class="gate" id="gate">
+    <div class="gate__inner">
+      <p class="label gate__label">For Ayinke</p>
+      <button class="gate__circle" type="button" id="gate-open" aria-label="Hold to open the page">
+        <span class="gate__breath" aria-hidden="true">
+          <svg class="gate__ring" viewBox="0 0 96 96" focusable="false">
+            <circle class="gate__ring-track" cx="48" cy="48" r="46.5"/>
+            <circle class="gate__ring-progress" id="gate-ring-progress" cx="48" cy="48" r="46.5" pathLength="1"/>
+          </svg>
+          <svg class="gate__heart" viewBox="0 0 24 24" focusable="false"><use href="#i-heart"/></svg>
+        </span>
+      </button>
+      <p class="gate__caption">Hold to open</p>
+      <button class="text-btn gate__skip" type="button" id="gate-skip">Skip</button>
+    </div>
+  </div>
+
+  <!-- Moment sheet (Press when) -->
+  <div class="sheet" id="sheet" role="dialog" aria-modal="true" aria-labelledby="sheet-title" hidden>
+    <div class="sheet__scroll" id="sheet-scroll">
+      <div class="sheet__top">
+        <p class="label sheet__label" id="sheet-title">When you miss me</p>
+        <button class="text-btn sheet__skip" type="button" id="sheet-skip">Read the message now</button>
+      </div>
+      <div class="sheet__content" id="sheet-content"><!-- moments are moved here --></div>
+    </div>
+    <div class="sheet__bar">
+      <button class="text-btn" type="button" id="sheet-close">Close</button>
+      <button class="text-btn" type="button" id="sheet-next">Next moment</button>
+    </div>
+  </div>
+
+  <!-- Photo lightbox (gallery) -->
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Photo" hidden>
+    <div class="lightbox__backdrop" id="lightbox-backdrop"></div>
+    <div class="lightbox__stage" id="lightbox-stage">
+      <figure class="lightbox__figure" id="lightbox-figure">
+        <div class="lightbox__frame" id="lightbox-frame"></div>
+        <figcaption class="lightbox__caption" id="lightbox-caption">
+          <span class="lightbox__title" id="lightbox-title"></span>
+          <span class="lightbox__meta" id="lightbox-meta"></span>
+        </figcaption>
+      </figure>
+      <button class="text-btn lightbox__close" type="button" id="lightbox-close">Close</button>
+      <button class="icon-btn lightbox__prev" type="button" id="lightbox-prev" aria-label="Previous photo">
+        <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M15 5l-7 7 7 7"/></svg>
+      </button>
+      <button class="icon-btn lightbox__next" type="button" id="lightbox-next" aria-label="Next photo">
+        <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M9 5l7 7-7 7"/></svg>
+      </button>
+    </div>
+  </div>
+
+  <!-- Shared effects layer: heart pool and confetti canvas -->
+  <div class="fx" id="fx" aria-hidden="true">
+    <canvas class="fx__canvas" id="fx-canvas"></canvas>
+  </div>
+
+  <!-- GSAP 3.12.5, served from this folder so the page works offline -->
+  <script src="vendor/gsap/gsap.min.js"></script>
+  <script src="vendor/gsap/ScrollTrigger.min.js"></script>
+  <script src="vendor/gsap/Flip.min.js"></script>
+  <script src="vendor/gsap/Draggable.min.js"></script>
+
+  <script src="js/core.js"></script>
+  <script src="js/opening.js"></script>
+  <script src="js/counter.js"></script>
+  <script src="js/reasons.js"></script>
+  <script src="js/press-when.js"></script>
+  <script src="js/gallery.js"></script>
+  <script src="js/letter.js"></script>
+  <script src="js/finale.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
